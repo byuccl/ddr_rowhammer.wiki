@@ -2,8 +2,8 @@
 
 ## DDR
 
-[DDR Resources](DDR-Resources.md)
+[DDR Resources](DDR-Resources)
 
 ## Rowhammer
 
-[ZCU104](zcu104.md)
+[ZCU104](zcu104)
