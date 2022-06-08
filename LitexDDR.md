@@ -4,9 +4,9 @@ This page provides information and documentation about the [Litex DDR controller
 
 ## Repository Organization
 
-* Top
+* **Top**
   * bench
-  * doc: diagrams and figures
+  * **doc**: diagrams and figures
   * examples: .yaml files providing example board implementations of the core
   * litedram
     * core
