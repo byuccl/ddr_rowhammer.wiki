@@ -11,7 +11,10 @@ This page provides information and documentation about the [Litex DDR controller
   * [litedram](https://github.com/enjoy-digital/litedram/tree/master/litedram): litedram sources
   * [test](https://github.com/enjoy-digital/litedram/tree/master/test): module testbench files
 
-**litedram**:
-  * **core**:
-  * **frontend**:
-  * **phy**:
+[litedram](https://github.com/enjoy-digital/litedram/tree/master/litedram)
+
+[litedram/core](https://github.com/enjoy-digital/litedram/tree/master/litedram/core)
+
+[litedram/frontend](https://github.com/enjoy-digital/litedram/tree/master/litedram/frontend)
+
+[litedram/phy](https://github.com/enjoy-digital/litedram/tree/master/litedram/phy)
