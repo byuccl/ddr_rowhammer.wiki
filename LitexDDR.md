@@ -6,7 +6,7 @@ This page provides information and documentation about the [Litex DDR controller
   * **SDR**: Single Data Rate SDRAM
   * **DDR**: Double-Data Rate SDRAM
   * **QDR**: Quad-Data Rate
-  * **DFI**: DDR PHY Interface
+  * **DFI**: [DDR PHY Interface](https://www.ddr-phy.org/)
   * **RPC**: Reduced Pin Count DDR
   * **SPD**: [Serial Presence Detect](https://en.wikipedia.org/wiki/Serial_presence_detect)
   * **SIMM**: Single in-line memory modules
@@ -39,13 +39,13 @@ This page provides information and documentation about the [Litex DDR controller
   * [refresher.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/core/refresher.py): Executes the refresh commands.
 
 [litedram/frontend](https://github.com/enjoy-digital/litedram/tree/master/litedram/frontend)
-  * [adapter.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/frontend/adapter.py)
-  * [axi.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/frontend/axi.py)
-  * [bist.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/frontend/bist.py)
-  * [dma.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/frontend/dma.py)
-  * [ecc.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/frontend/ecc.py)
-  * [fifo.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/frontend/fifo.py)
-  * [wishbone.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/frontend/wishbone.py)
+  * [adapter.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/frontend/adapter.py): Provides up and down conversion of data width to adapt the controller to the external interface.
+  * [axi.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/frontend/axi.py): Converts native ports to AXI ports.
+  * [bist.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/frontend/bist.py): A built in self test module for liteDRAM. Memory pattern generators and checkers.
+  * [dma.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/frontend/dma.py): Provides DMA read and write to the DRAM. Includes fifos.
+  * [ecc.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/frontend/ecc.py): Adds ECC to native ports.
+  * [fifo.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/frontend/fifo.py): Provide FIFO interface to DDR. Treat DRAM interface as FIFO rather than random accdess.
+  * [wishbone.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/frontend/wishbone.py): Provides Wishbone interface to DDR.
 
 [litedram/phy](https://github.com/enjoy-digital/litedram/tree/master/litedram/phy)
   * [dfi.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/phy/dfi.py)
