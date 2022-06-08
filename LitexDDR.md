@@ -31,6 +31,8 @@ This page provides information and documentation about the [Litex DDR controller
 
 [litedram/core](https://github.com/enjoy-digital/litedram/tree/master/litedram/core)
   * [bandwidth.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/core/bandwidth.py): Used to measure the bandwidth of the DDR controller.
+  * [bankmachine.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/core/bankmachine.py): Converts address requests to DRAM commands in banks and active rows. 
+  * [controller.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/core/controller.py): The actual controller module. Instances a front end interface, refresh module, bankmachine, and multiplexer.
 
 [litedram/frontend](https://github.com/enjoy-digital/litedram/tree/master/litedram/frontend)
   * d
