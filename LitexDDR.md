@@ -9,7 +9,7 @@ This page provides information and documentation about the [Litex DDR controller
   * [doc](https://github.com/enjoy-digital/litedram/tree/master/doc): diagrams and figures
   * [examples](https://github.com/enjoy-digital/litedram/tree/master/examples): .yaml files providing example board implementations of the core
   * [litedram](https://github.com/enjoy-digital/litedram/tree/master/litedram): litedram sources
-  * [test](https://github.com/enjoy-digital/litedram/tree/master/test):
+  * [test](https://github.com/enjoy-digital/litedram/tree/master/test): module testbench files
 
 **litedram**:
   * **core**:
