@@ -12,6 +12,7 @@ This page provides information and documentation about the [Litex DDR controller
   * **SIMM**: Single in-line memory modules
   * **DIMM**: [Dual In-line Memory Module](https://en.wikipedia.org/wiki/DIMM)
   * **SO-DIMM**: Small size DIMM (used in laptops)
+  * **CSR**: Control-Status Register
 
 ## Repository Organization
 
