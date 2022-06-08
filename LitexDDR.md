@@ -25,7 +25,7 @@ This page provides information and documentation about the [Litex DDR controller
 [litedram](https://github.com/enjoy-digital/litedram/tree/master/litedram): top-level directory of litedram sources
   * [common.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/common.py): Constants and functions used throughout the core
   * [dfii.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/dfii.py): Provides functions to support [DDR PHY Interface (DFI)](https://www.ddr-phy.org/)
-  * [gen.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/gen.py): Used to generate a verilog DDR core _outside_ of the litex SoC environment. Uses the yaml files in the [examples](https://github.com/enjoy-digital/litedram/tree/master/examples) directory to build a verlog core. Limited to those boards with a corresponding yaml file.
+  * [gen.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/gen.py): Used to generate a verilog DDR core _outside_ of the litex SoC environment (the core is intended to be used in the litex SoC environment). Uses the yaml files in the [examples](https://github.com/enjoy-digital/litedram/tree/master/examples) directory to build a verlog core. Limited to those boards with a corresponding yaml file.
   * [init.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/init.py): Functions and constants to support the initialization phase of the DDR (including initialization sequences). 
   * [modules.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/modules.py): Functions and constants to support DRAM modules (rather than individual devices). Also contains lots of constants of different DDR devices.
 
