@@ -1,0 +1,1 @@
+python hw_rowhammer.py --nrows 512 --read_count 10e6 --pattern 01_in_row --row-pairs const --const-rows-pair 550 600 --no-refresh
