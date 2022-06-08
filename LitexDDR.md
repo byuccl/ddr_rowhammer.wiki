@@ -13,7 +13,10 @@ This page provides information and documentation about the [Litex DDR controller
 
 [litedram](https://github.com/enjoy-digital/litedram/tree/master/litedram): top-level directory of litedram sources
   * [common.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/common.py): Constants and functions used throughout the core
-  * [dfii.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/dfii.py): [DDR PHY Interface (DFI)](https://www.ddr-phy.org/) helper functions
+  * [dfii.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/dfii.py): Provides functions to support [DDR PHY Interface (DFI)](https://www.ddr-phy.org/)
+  * [gen.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/gen.py): Used to generate a verilog DDR core _outside_ of the litex SoC environment. Uses the yaml files in the [examples](https://github.com/enjoy-digital/litedram/tree/master/examples) directory to build a verlog core. Limited to those boards with a corresponding yaml file.
+  * 
+
 
 [litedram/core](https://github.com/enjoy-digital/litedram/tree/master/litedram/core)
   * d
