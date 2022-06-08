@@ -30,7 +30,7 @@ This page provides information and documentation about the [Litex DDR controller
   * [modules.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/modules.py): Functions and constants to support DRAM modules (rather than individual devices). Also contains lots of constants of different DDR devices.
 
 [litedram/core](https://github.com/enjoy-digital/litedram/tree/master/litedram/core)
-  * [bandwidth.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/core/bandwidth.py):
+  * [bandwidth.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/core/bandwidth.py): Used to measure the bandwidth of the DDR controller.
 
 [litedram/frontend](https://github.com/enjoy-digital/litedram/tree/master/litedram/frontend)
   * d
