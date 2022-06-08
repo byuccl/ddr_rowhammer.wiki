@@ -7,3 +7,17 @@
 ## Rowhammer
 
 [ZCU104](zcu104)
+
+## Miscellaneous
+
+### TO DO
+
+* Include instructions on GitHub cli installation?
+  * It configures git to use itself for authentication, making pulling and pushing github repos faster since an API token doesn't need to be pasted each time.
+* Create makefile to automate setup and testing?
+* Create standard testing procedures.
+  * Save a copy of the command(s) run.
+  * Save a copy of the resultant output.
+  * Additional Information?
+    * Commit hash?
+    * Branch?
