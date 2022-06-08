@@ -5,7 +5,7 @@ This page provides information and documentation about the [Litex DDR controller
 ## Definitions
   * **DDR**: Double-Data Rate SDRAM
   * **DFI**: DDR PHY Interface
-  * **RPC**: 
+  * **RPC**: Reduced Pin Count DDR
 
 ## Repository Organization
 
