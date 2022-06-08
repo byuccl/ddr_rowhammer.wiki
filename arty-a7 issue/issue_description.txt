@@ -1,0 +1,5 @@
+I have been running this tester on the arty-a7 board. When I started using it, when first following the instructions, the example command 
+
+'python hw_rowhammer.py --nrows 512 --read_count 10e6 --pattern 01_in_row --row-pairs const --const-rows-pair 54 133 --no-refresh'
+
+didn't initially produce any errors. I tried a previous commit of the tester from April 20th, and after using the exact same command the tester produced rowhammer errors as expected on rows 53, 55, 132, and 134. I experimented with the current version and found that using the 'const' attack with row numbers defined above 512 and skipping every other 512 rows produces expected rowhammer errors (for example, '--const-rows-pair 550 600' or '--const-rows-pair 1600 1700). So, I am wondering if either the documentation could be updated or the code could be slightly adjusted.
