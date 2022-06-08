@@ -11,8 +11,9 @@ This page provides information and documentation about the [Litex DDR controller
   * [litedram](https://github.com/enjoy-digital/litedram/tree/master/litedram): litedram sources
   * [test](https://github.com/enjoy-digital/litedram/tree/master/test): module testbench files
 
-[litedram](https://github.com/enjoy-digital/litedram/tree/master/litedram)
+[litedram](https://github.com/enjoy-digital/litedram/tree/master/litedram): top-level directory of litedram sources
   * [common.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/common.py): Constants and functions used throughout the core
+  * [dfii.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/dfii.py): [DDR PHY Interface (DFI)](https://www.ddr-phy.org/) helper functions
 
 [litedram/core](https://github.com/enjoy-digital/litedram/tree/master/litedram/core)
   * d
