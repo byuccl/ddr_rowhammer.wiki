@@ -3,10 +3,15 @@
 This page provides information and documentation about the [Litex DDR controller](https://github.com/enjoy-digital/litedram/tree/master/litedram).
 
 ## Definitions
+  * **SDR**: Single Data Rate SDRAM
   * **DDR**: Double-Data Rate SDRAM
+  * **QDR**: 
   * **DFI**: DDR PHY Interface
   * **RPC**: Reduced Pin Count DDR
   * **SPD**: [Serial Presence Detect](https://en.wikipedia.org/wiki/Serial_presence_detect)
+  * **SIMM**: Single in-line memory modules
+  * **DIMM**: [Dual In-line Memory Module](https://en.wikipedia.org/wiki/DIMM)
+  * **SO-DIMM**: Small size DIMM (used in laptops)
 
 ## Repository Organization
 
@@ -22,7 +27,7 @@ This page provides information and documentation about the [Litex DDR controller
   * [dfii.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/dfii.py): Provides functions to support [DDR PHY Interface (DFI)](https://www.ddr-phy.org/)
   * [gen.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/gen.py): Used to generate a verilog DDR core _outside_ of the litex SoC environment. Uses the yaml files in the [examples](https://github.com/enjoy-digital/litedram/tree/master/examples) directory to build a verlog core. Limited to those boards with a corresponding yaml file.
   * [init.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/init.py): Functions and constants to support the initialization phase of the DDR (including initialization sequences). 
-  * [modules.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/modules.py):
+  * [modules.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/modules.py): Functions and constants to support DRAM modules (rather than individual devices). Also contains lots of constants of different DDR devices.
 
 [litedram/core](https://github.com/enjoy-digital/litedram/tree/master/litedram/core)
   * d
