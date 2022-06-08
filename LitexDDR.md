@@ -12,11 +12,14 @@ This page provides information and documentation about the [Litex DDR controller
   * [test](https://github.com/enjoy-digital/litedram/tree/master/test): module testbench files
 
 [litedram](https://github.com/enjoy-digital/litedram/tree/master/litedram)
-  * d
+  * [common.py](https://github.com/enjoy-digital/litedram/blob/master/litedram/common.py): Constants and functions used throughout the core
+
 [litedram/core](https://github.com/enjoy-digital/litedram/tree/master/litedram/core)
   * d
+
 [litedram/frontend](https://github.com/enjoy-digital/litedram/tree/master/litedram/frontend)
   * d
+
 [litedram/phy](https://github.com/enjoy-digital/litedram/tree/master/litedram/phy)
   *
 
