@@ -5,7 +5,7 @@ This page provides information and documentation about the [Litex DDR controller
 ## Definitions
   * **SDR**: Single Data Rate SDRAM
   * **DDR**: Double-Data Rate SDRAM
-  * **QDR**: 
+  * **QDR**: Quad-Data Rate
   * **DFI**: DDR PHY Interface
   * **RPC**: Reduced Pin Count DDR
   * **SPD**: [Serial Presence Detect](https://en.wikipedia.org/wiki/Serial_presence_detect)
