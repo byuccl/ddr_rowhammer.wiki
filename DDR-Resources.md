@@ -5,3 +5,14 @@ This page contains links for helpful information about DRAM and DDR Controllers
 * [DDR2](https://en.wikipedia.org/wiki/DDR2_SDRAM)
 * [Micron Data sheet from Arty 7 board](https://www.micron.com/products/dram/ddr3-sdram/part-catalog/mt41k128m16jt-125) 256MB DDR3L SDRAM
 * [Arty Board](https://digilent.com/shop/arty-a7-artix-7-fpga-development-board/)
+
+## DFI
+* **Standard:** https://www.ddr-phy.org/
+* **5.1:** [DDR_PHY_Interface_Specification_v5_1.pdf](https://github.com/byuccl/ddr_rowhammer/files/8872954/DDR_PHY_Interface_Specification_v5_1.pdf)
+* **5.0pre:** [DDR_PHY_Interface_Specification_v5_0.pdf](https://github.com/byuccl/ddr_rowhammer/files/8872955/DDR_PHY_Interface_Specification_v5_0.pdf)
+* **4.0:** [DDR_PHY_Interface_Specification_v4_0.pdf](https://github.com/byuccl/ddr_rowhammer/files/8872956/DDR_PHY_Interface_Specification_v4_0.pdf)
+* **3.1:** [DDR_PHY_Interface_Specification_v3_1.pdf](https://github.com/byuccl/ddr_rowhammer/files/8872957/DDR_PHY_Interface_Specification_v3_1.pdf)
+* **3.0:** [DDR_PHY_Interface_Specification__v3_0.pdf](https://github.com/byuccl/ddr_rowhammer/files/8872958/DDR_PHY_Interface_Specification__v3_0.pdf)
+* **2.1:** [DDR_PHY_Interface_Specification_v2_1_1.pdf](https://github.com/byuccl/ddr_rowhammer/files/8872959/DDR_PHY_Interface_Specification_v2_1_1.pdf)
+* **2.0:** [ddr_phy_interface_spec_v2_0_7April2008.pdf](https://github.com/byuccl/ddr_rowhammer/files/8872960/ddr_phy_interface_spec_v2_0_7April2008.pdf)
+*  **1.0:** [DEN003973_Rev1_7_DFI-Specification.pdf](https://github.com/byuccl/ddr_rowhammer/files/8872961/DEN003973_Rev1_7_DFI-Specification.pdf)
