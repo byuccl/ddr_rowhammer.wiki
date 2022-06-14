@@ -2,17 +2,6 @@
 
 This page provides information and documentation about the [Litex DDR controller](https://github.com/enjoy-digital/litedram/tree/master/litedram).
 
-## Definitions
-  * **SDR**: Single Data Rate SDRAM
-  * **DDR**: Double-Data Rate SDRAM
-  * **QDR**: Quad-Data Rate
-  * **DFI**: [DDR PHY Interface](https://www.ddr-phy.org/)
-  * **RPC**: Reduced Pin Count DDR
-  * **SPD**: [Serial Presence Detect](https://en.wikipedia.org/wiki/Serial_presence_detect)
-  * **SIMM**: Single in-line memory modules
-  * **DIMM**: [Dual In-line Memory Module](https://en.wikipedia.org/wiki/DIMM)
-  * **SO-DIMM**: Small size DIMM (used in laptops)
-  * **CSR**: Control-Status Register
 
 ## Repository Organization
 
