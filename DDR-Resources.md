@@ -8,6 +8,19 @@ This page contains links for helpful information about DRAM and DDR Controllers
 * [DDR4 Basics](https://www.systemverilog.io/ddr4-basics)
 * [DRAM Introduction](https://www.allaboutcircuits.com/technical-articles/introduction-to-dram-dynamic-random-access-memory/)
 
+## Definitions
+  * **SDR**: Single Data Rate SDRAM
+  * **DDR**: Double-Data Rate SDRAM
+  * **QDR**: Quad-Data Rate
+  * **DFI**: [DDR PHY Interface](https://www.ddr-phy.org/)
+  * **RPC**: Reduced Pin Count DDR
+  * **SPD**: [Serial Presence Detect](https://en.wikipedia.org/wiki/Serial_presence_detect)
+  * **SIMM**: Single in-line memory modules
+  * **DIMM**: [Dual In-line Memory Module](https://en.wikipedia.org/wiki/DIMM)
+  * **SO-DIMM**: Small size DIMM (used in laptops)
+  * **CSR**: Control-Status Register
+
+
 ## DFI
 * **Standard:** https://www.ddr-phy.org/
 * **5.1:** [DDR_PHY_Interface_Specification_v5_1.pdf](https://github.com/byuccl/ddr_rowhammer/files/8872954/DDR_PHY_Interface_Specification_v5_1.pdf)
