@@ -3,6 +3,7 @@
 This page contains links for helpful information about DRAM and DDR Controllers
 
 * [DRAM Introduction](https://www.allaboutcircuits.com/technical-articles/introduction-to-dram-dynamic-random-access-memory/) Brief overview of DDR basics from allaboutcircuits.com. Info on basic DRAM cell, organization of DRAM chip, and modules.
+* [Executing DRAM Commands](https://www.allaboutcircuits.com/technical-articles/executing-commands-memory-dram-commands/) Describes the commands used to control and interact with DRAM.
 * [Wikipedia DDR2 article](https://en.wikipedia.org/wiki/DDR2_SDRAM)
 * [Micron Data for mt41k128 (Arty 7 board)](https://www.micron.com/products/dram/ddr3-sdram/part-catalog/mt41k128m16jt-125) 256MB DDR3L SDRAM
 * [Arty Board home page](https://digilent.com/shop/arty-a7-artix-7-fpga-development-board/)
