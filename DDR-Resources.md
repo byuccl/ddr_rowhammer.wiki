@@ -15,6 +15,8 @@ This page contains links for helpful information about DRAM and DDR Controllers
 * [Micron Data for mt41k128 (Arty 7 board)](https://www.micron.com/products/dram/ddr3-sdram/part-catalog/mt41k128m16jt-125) 256MB DDR3L SDRAM
 * [Arty Board home page](https://digilent.com/shop/arty-a7-artix-7-fpga-development-board/)
 * [PG160](https://docs.xilinx.com/v/u/en-US/pg150-ultrascale-memory-ip): Xilinx Mig IP documentation (has a lot of interesting and helpful tutorial information)
+* Simulation Tools
+  * DRAMsim3: a Cycle-accurate, Thermal-Capable DRAM Simulator ([Paper](https://doi.org/10.1109/LCA.2020.2973991)) ([GitHub](https://github.com/umd-memsys/DRAMsim3))
 
 ## Definitions
   * **SDR**: Single Data Rate SDRAM
