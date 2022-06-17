@@ -17,6 +17,7 @@ This page contains links for helpful information about DRAM and DDR Controllers
 * [PG160](https://docs.xilinx.com/v/u/en-US/pg150-ultrascale-memory-ip): Xilinx Mig IP documentation (has a lot of interesting and helpful tutorial information)
 * Simulation Tools
   * DRAMsim3: a Cycle-accurate, Thermal-Capable DRAM Simulator ([Paper](https://doi.org/10.1109/LCA.2020.2973991)) ([GitHub](https://github.com/umd-memsys/DRAMsim3))
+  * DRAMSim2: A Cycle Accurate DRAM Simulator ([Paper](https://doi.org/10.1109/L-CA.2011.4)) ([GitHub](https://github.com/umd-memsys/DRAMSim2))
 
 ## Definitions
   * **SDR**: Single Data Rate SDRAM
