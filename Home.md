@@ -8,6 +8,8 @@
 
 [ZCU104](zcu104)
 
+[hammer-kit](https://github.com/google/hammer-kit): This was referenced by a comment in the litex-rowhammer-tester.
+
 ## Miscellaneous
 
 ### TO DO
