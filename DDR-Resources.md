@@ -4,7 +4,7 @@ This page contains links for helpful information about DRAM and DDR Controllers
 
 * [DRAM Introduction](https://www.allaboutcircuits.com/technical-articles/introduction-to-dram-dynamic-random-access-memory/): Brief overview of DDR basics from allaboutcircuits.com. Info on basic DRAM cell, organization of DRAM chip, and modules.
 * [Executing DRAM Commands](https://www.allaboutcircuits.com/technical-articles/executing-commands-memory-dram-commands/): Describes the commands used to control and interact with DRAM.
-* [High-Performance DRAM System Design Constraints and Considerations](http://drum.lib.umd.edu/bitstream/1903/11269/1/Gross_umd_0117N_11844.pdf): See particularly Chapters 2-4.
+* [High-Performance DRAM System Design Constraints and Considerations](http://drum.lib.umd.edu/bitstream/1903/11269/1/Gross_umd_0117N_11844.pdf): Joseph G. Gross MS thesis, University of Maryland, College Park. See particularly Chapters 2-4.
 * [Synchronous Dynamic Random-Access Memory (SDRAM)](https://en.wikipedia.org/wiki/Synchronous_dynamic_random-access_memory)
 * [Wikipedia DDR2 article](https://en.wikipedia.org/wiki/DDR2_SDRAM)
 * DDR4 SDRAM
