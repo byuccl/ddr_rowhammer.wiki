@@ -4,6 +4,8 @@
 
 [DDR Resources](DDR-Resources)
 
+[DDR Mode Registers](DDR-Mode-Registers)
+
 ## Rowhammer
 
 [ZCU104](zcu104)
