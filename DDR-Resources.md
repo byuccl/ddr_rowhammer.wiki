@@ -7,6 +7,8 @@ This page contains links for helpful information about DRAM and DDR Controllers
 * [High-Performance DRAM System Design Constraints and Considerations](http://drum.lib.umd.edu/bitstream/1903/11269/1/Gross_umd_0117N_11844.pdf): Joseph G. Gross MS thesis, University of Maryland, College Park. See particularly Chapters 2-4.
 * [Synchronous Dynamic Random-Access Memory (SDRAM)](https://en.wikipedia.org/wiki/Synchronous_dynamic_random-access_memory)
 * [Wikipedia DDR2 article](https://en.wikipedia.org/wiki/DDR2_SDRAM)
+* Paper from Tim: [A Write-Buffer Scheme to Protect Cache
+Memories Against Multiple-Bit Errors](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9857910)
 * DDR4 SDRAM
   * [Understanding the Basics](https://www.systemverilog.io/ddr4-basics)
   * [Initialization, Training and Calibration](https://www.systemverilog.io/ddr4-initialization-and-calibration)
