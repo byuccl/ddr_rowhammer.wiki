@@ -1,0 +1,27 @@
+# Making a TMR design
+
+1. Create a new directory.
+2. In this new directory, download this zip file and extract: 
+[spydrnet-shrec-master.zip](https://github.com/byuccl/ddr_rowhammer/files/9531150/spydrnet-shrec-master.zip)
+   
+   (Make sure the folder spydrnet-shrec-master isn't contained in another folder of a similar name.)
+
+3. Also obtain the python scripts ['generate_tmr_edifs.py' and 'lib.py' and put these in the directory.](https://github.com/byuccl/ddr_rowhammer/files/9531149/pythonscripts.zip)
+4. Run the commands 'pip install spydrnet' and 'pip install spydrnet-tmr'
+5. Clone this repository into the directory: https://github.com/byuccl/spydrnet-tmr
+6. Create two new folders in the directory, called 'input_edifs' and 'output_edifs'
+7. Navigate into the repo 'spydrnet-tmr' and run the command 'pip install .'
+8. Navigate out of this repo and into the file 'spydrnet-shrec-master', run 'pip install .' again.
+9. Obtain either the .edf or .edn file for your project and place in the 'input_edifs' folder.
+   
+   (Open Vivado, then File>checkpoint>open, then open your project's .dcp file (in build>board_name>gateware if using litex), then File>Export>Export Netlist and hit 'ok'. A .edn file should be near your project folder)
+   
+   (When generating the project with Litex, we found that the edif file used a LUT with a clock, triplicating this and causing an error in the final implementation step. To fix this, in the main verilog file at the top, delete the first parameter text: '(* dont_touch = "true" *)', then run synthesis, open synthesized design, then file>export>export netlist and 'ok')
+
+10. Now, navigate to the original directory you created and run 'python3 ./generate_tmr_edifs.py'. This may take a while.
+11. Once done, open Vivado and create a new project. Name it something like '<board_name> tmr', and select Post-synthesis project.
+12. When it asks for a Netlist source, add the .edf file **from the output_edifs folder.**
+13. Add an xdc file as a constraint, and select the correct part.
+14. With the project created, run implementation and generate the bitstream. Once this finishes, go to File>Export>Export Bitstream File. Name it and save it somewhere memorable.
+
+    (If the project doesn't meet timing restraints, try rerunning implementation with the Extra Timing Opt stragegy: Go to tools>settings>Implementation and under the heading Settings where it says 'Strategy:', select Performance_ExtraTimingOpt..., then hit 'apply', then 'ok' and run Implementation)
