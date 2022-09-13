@@ -21,6 +21,13 @@
 10. Once done, open Vivado and create a new project. Name it something like '<board_name> tmr', and select Post-synthesis project.
 11. When it asks for a Netlist source, add the .edf file **from the output_edifs folder.**
 12. Add an xdc file as a constraint, and select the correct part.
+
+   (Litex generates an xdc file with the line:
+
+set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_clk]] -group [get_clocks -include_generated_clocks -of [get_nets main_clkin]] -asynchronous
+   
+This needs to be replicated twice, with sys_clk renamed for each of them.)
+
 13. With the project created, run implementation and generate the bitstream. Once this finishes, go to File>Export>Export Bitstream File. Name it and save it somewhere memorable.
 
     (If the project doesn't meet timing restraints, try rerunning implementation with the Extra Timing Opt stragegy: Go to tools>settings>Implementation and under the heading Settings where it says 'Strategy:', select Performance_ExtraTimingOpt..., then hit 'apply', then 'ok' and run Implementation)
