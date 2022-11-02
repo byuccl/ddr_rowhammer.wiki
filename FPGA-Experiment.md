@@ -1,4 +1,3 @@
-#FPGA Experiment
 
 To set up the experiment, from start to finish:
 
