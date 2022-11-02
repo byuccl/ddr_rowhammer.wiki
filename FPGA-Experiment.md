@@ -1,7 +1,5 @@
 #FPGA Experiment
 
-Some of these steps may be redundant, but this is how to set up everything starting from nothing.
-
 To set up the experiment, from start to finish:
 
 1. Download Litex and replace the Litex repository with the one in our ddr_rowhammer repository. 
