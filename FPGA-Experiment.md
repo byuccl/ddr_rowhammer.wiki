@@ -1,11 +1,10 @@
+Litex and Experiment setup:
 
-To set up the experiment, from start to finish:
-
-1. Download Litex and replace the Litex repository with the one in our ddr_rowhammer repository. 
-[(Litex installation instructions)](https://github.com/enjoy-digital/litex/wiki/Installation). 
-2. Run the corresponding executable in litex-boards/litex_boards/targets/ named after the board. Run with arguments --build. A bitstream will generate.
-3. Save the bitstream somewhere for the non-tmr design.
-4. Make a TMR design. The vivado xpr file to open the project can be found in the generated build directory: build>(board_name)>gateware>(board_name).xpr. Follow the instructions in the 'Making TMR' section of this wiki.
-5. In the pexpect script, change the name of the bitstream to the corresponding name you want to test. Place this bitstream in the JCM.
-6. Plug in the board. Connect both USBs from the nexys video to the computer. Connect the JCM to the nexys video via JTAG. Connect the JCM and netbooter to ethernet as well.
-7. Run the pexpect script.
+1. Clone the byuccl/ddr_rowhammer repository and checkout the branch 'organizing'.
+3. Navigate to beamtest/soc/. Check that the provided make file has the version of Vivado that you will use.
+3. Run the command 'make all'. For now, the make file will run a command to build and load the bitstream; plug the board into the computer beforehand.
+- A python virtual environment will be set up. You can use '. env.sh' to use this environment. Our version of Litex and implemented BIST will be cloned as well as all the submodules of Litex included in the ddr_rowhammer repo. 
+4. Save a copy of the bitstream somewhere for the non-TMR design (in build>(board_name)>gateware). 
+5. Make a TMR design. The vivado xpr file to open the project can be found in the generated build directory: build>(board_name)>gateware>(board_name).xpr. Follow the instructions in the ['Making TMR'](https://github.com/byuccl/ddr_rowhammer/wiki/Making-TMR) section of this wiki.
+6. Use scp to place these bitstreams in the JCM.
+7. To simply run the bist once the bitstream has been loaded onto the board, run the command 'Litex_term /dev/ttyUSBX' (where X is replaced with the TTYUSB device number on the computer). If this command is not implemented, alternatively you can run the executable in Type 'help' for a list of commands. The command to start the bist is 'sdram_bist'. Commonly, we've been using a burst length of 0x2000.
