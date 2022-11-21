@@ -1,6 +1,6 @@
 # DDR-Testing-Example
 
-<table>
+<table style="width:50%">
 <tr VALIGN=TOP>
 <td>
 
