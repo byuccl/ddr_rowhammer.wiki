@@ -1,6 +1,14 @@
 # DDR-Testing-Example
 
-<table style="width:50%">
+<table>
+<tr>
+<th style="width:50%">
+LiteX Terminal
+</th>
+<th style="width:50%">
+UARTbone
+</th>
+</tr>
 <tr VALIGN=TOP>
 <td>
 
