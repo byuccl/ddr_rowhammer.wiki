@@ -1,5 +1,6 @@
 # DDR-Testing-Example
 
+<div examplecodes width="50%">
 <table>
 <tr>
 <th width="50%">
@@ -223,3 +224,4 @@ litex_server --uart --uart-port /dev/serial/by-id/usb-Digilent_Digilent_USB_Devi
 </td>
 </tr>
 </table>
+</div>
