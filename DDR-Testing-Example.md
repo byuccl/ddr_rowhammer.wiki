@@ -2,10 +2,10 @@
 
 <table>
 <tr>
-<th style="width:50%">
+<th width="50%">
 LiteX Terminal
 </th>
-<th style="width:50%">
+<th width="50%">
 UARTbone
 </th>
 </tr>
