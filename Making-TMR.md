@@ -2,7 +2,7 @@
 
 1. Create a new directory.
    * **MJW**: I created a new virtual environment just to keep my main python installation clean
-1. Run `pip install spydrnet`
+1. Run `pip install spydrnet networkx`
 1. In this new directory, download this zip file and extract: 
 [spydrnet-shrec-master.zip](https://github.com/byuccl/ddr_rowhammer/files/9531150/spydrnet-shrec-master.zip)
    * (Make sure the folder spydrnet-shrec-master isn't contained in another folder of a similar name.)
