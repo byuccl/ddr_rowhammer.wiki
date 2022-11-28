@@ -11,8 +11,8 @@
 4. Clone this repository into the directory: https://github.com/byuccl/spydrnet-tmr
    * `git clone git@github.com:byuccl/spydrnet-tmr.git`
 5. Create two new folders in the directory, called 'input_edifs' and 'output_edifs'
-6. Navigate into the repo 'spydrnet-tmr' and run the command 'pip install .'.
-7. Navigate out of this repo and into the file 'spydrnet-shrec-master', run 'pip install .' again.
+6. Navigate into the repo 'spydrnet-tmr' and run the command `pip install .`.
+7. Navigate out of this repo and into the file 'spydrnet-shrec-master', run `pip install .` again.
 8. Obtain either the .edf or .edn file for your project and place in the 'input_edifs' folder.
    
    (Open Vivado, then File>checkpoint>open, then open your project's .dcp file (in build>board_name>gateware if using litex), then File>Export>Export Netlist and hit 'ok'. A .edn file should be near your project folder)
