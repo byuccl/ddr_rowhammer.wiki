@@ -8,6 +8,7 @@
 
 3. Also obtain the python scripts ['generate_tmr_edifs.py' and 'lib.py' and put these in the directory.](https://github.com/byuccl/ddr_rowhammer/files/9531149/pythonscripts.zip)
 4. Clone this repository into the directory: https://github.com/byuccl/spydrnet-tmr
+   * `git clone git@github.com:byuccl/spydrnet-tmr.git`
 5. Create two new folders in the directory, called 'input_edifs' and 'output_edifs'
 6. Navigate into the repo 'spydrnet-tmr' and run the command 'pip install .'.
 7. Navigate out of this repo and into the file 'spydrnet-shrec-master', run 'pip install .' again.
