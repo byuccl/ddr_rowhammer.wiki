@@ -1,4 +1,4 @@
-# Making a TMR design
+# Building a TMR design
 
 1. Create a base new directory for the TMR project
    * **MJW**: I created a new virtual environment just to keep my main python installation clean
