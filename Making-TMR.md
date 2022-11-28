@@ -3,10 +3,8 @@
 1. Create a new directory.
 2. In this new directory, download this zip file and extract: 
 [spydrnet-shrec-master.zip](https://github.com/byuccl/ddr_rowhammer/files/9531150/spydrnet-shrec-master.zip)
-   
-   (Make sure the folder spydrnet-shrec-master isn't contained in another folder of a similar name.)
-
-   **TODO**: Figure out which commit this relates to so we can extract from a commit rather than a zip file
+   * (Make sure the folder spydrnet-shrec-master isn't contained in another folder of a similar name.)
+   * **TODO**: Figure out which commit this relates to so we can extract from a commit rather than a zip file
 
 3. Also obtain the python scripts ['generate_tmr_edifs.py' and 'lib.py' and put these in the directory.](https://github.com/byuccl/ddr_rowhammer/files/9531149/pythonscripts.zip)
 4. Clone this repository into the directory: https://github.com/byuccl/spydrnet-tmr
