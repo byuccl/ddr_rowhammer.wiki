@@ -17,7 +17,7 @@
    
    (Open Vivado, then File>checkpoint>open, then open your project's .dcp file (in build>board_name>gateware if using litex), then File>Export>Export Netlist and hit 'ok'. A .edn file should be near your project folder)
    
-   (When generating the project with Litex, we found that the edif file used a LUT with a clock, triplicating this and causing an error in the final implementation step. To fix this, in the main verilog file at the top, delete the first parameter text: '(* dont_touch = "true" *)', then run synthesis, open synthesized design, then file>export>export netlist and 'ok')
+   (When generating the project with Litex, we found that the edif file used a LUT with a clock, triplicating this and causing an error in the final implementation step. To fix this, in the main verilog file at the top, delete the first parameter text: `(* dont_touch = "true" *)`, then run synthesis, open synthesized design, then file>export>export netlist and 'ok')
 
 9. Now, navigate to the original directory you created and run `python3 ./generate_tmr_edifs.py`. This may take a while.
 10. Once done, open Vivado and create a new project. Name it something like '<board_name> tmr', and select Post-synthesis project.
