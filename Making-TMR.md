@@ -21,11 +21,14 @@
    (When generating the project with Litex, we found that the edif file used a LUT with a clock, triplicating this and causing an error in the final implementation step. To fix this, in the main verilog file at the top, delete the first parameter text: `(* dont_touch = "true" *)`, then run synthesis, open synthesized design, then file>export>export netlist and 'ok')
 
 1. Now, navigate to the original directory you created and run `python3 ./generate_tmr_edifs.py`. This may take a while.
-1. Once done, open Vivado and create a new project. Name it something like '<board_name> tmr', and select Post-synthesis project.
-1. When it asks for a Netlist source, add the .edf file **from the output_edifs folder.**
-1. Add an xdc file as a constraint, and select the correct part.
+1. Once done, open Vivado and create a new project (name it something like '<board_name> tmr')
+  * Select Post-synthesis project
+  * When it asks for a Netlist source, add the .edf file **from the output_edifs folder.**
+  * Add an xdc file as a constraint (from the original copied .xdc file)
+  * Select the correct part: `xc7a200tsbg484-1`
 
-   (Litex generates an xdc file with the line:
+
+(Litex generates an xdc file with the line:
 
 ```
 set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_clk]] -group [get_clocks -include_generated_clocks -of [get_nets main_clkin]] -asynchronous
