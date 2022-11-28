@@ -2,7 +2,8 @@
 
 1. Create a new directory.
    * **MJW**: I created a new virtual environment just to keep my main python installation clean
-2. In this new directory, download this zip file and extract: 
+1. Run `pip install spydrnet`
+1. In this new directory, download this zip file and extract: 
 [spydrnet-shrec-master.zip](https://github.com/byuccl/ddr_rowhammer/files/9531150/spydrnet-shrec-master.zip)
    * (Make sure the folder spydrnet-shrec-master isn't contained in another folder of a similar name.)
    * **TODO**: Figure out which commit this relates to so we can extract from a commit rather than a zip file
