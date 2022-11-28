@@ -32,12 +32,13 @@ set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_
    
 This needs to be replicated twice, with sys_clk renamed to sys_clk_TMR_X (0-2) for each of them, as well as main_clkin renamed to main_clkin_TMR_0. Ex:
 
+```
 set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_clk_TMR_0]] -group [get_clocks -include_generated_clocks -of [get_nets main_clkin_TMR_0]] -asynchronous
 
 set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_clk_TMR_1]] -group [get_clocks -include_generated_clocks -of [get_nets main_clkin_TMR_0]] -asynchronous
 
 set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_clk_TMR_2]] -group [get_clocks -include_generated_clocks -of [get_nets main_clkin_TMR_0]] -asynchronous
-
+```
 
 13. With the project created, run implementation and generate the bitstream. Once this finishes, go to File>Export>Export Bitstream File. Name it and save it somewhere memorable.
 
