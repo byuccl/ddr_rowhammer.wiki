@@ -2,7 +2,7 @@
 
 1. Create a base new directory for the TMR project
    * **MJW**: I created a new virtual environment just to keep my main python installation clean
-1. Copy the `.xdc` file for the original ddr project into this directory
+1. Copy the `.xdc` file for the original ddr project into this directory (this will be modified for TMR)
 1. Run `pip install spydrnet networkx`
 1. In this new directory, download this zip file and extract: 
 [spydrnet-shrec-master.zip](https://github.com/byuccl/ddr_rowhammer/files/9531150/spydrnet-shrec-master.zip)
