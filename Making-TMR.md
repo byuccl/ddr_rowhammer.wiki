@@ -1,9 +1,10 @@
 # Building a TMR design
 
 1. Create the base VexRISCV project and make sure it works. This project will have the original files for the TMR process.
+  * When generating the project with Litex, we found that the edif file used a LUT with a clock, triplicating this and causing an error in the final implementation step. To fix this, in the main verilog file at the top, delete the first parameter text: `(* dont_touch = "true" *)`, then run synthesis, open synthesized design, then file>export>export netlist and 'ok')
 1. Create a base new directory for the TMR project
    * **MJW**: I created a new virtual environment just to keep my main python installation clean
-1. Copy the `.xdc` file for the original ddr project into this directory (this will be modified for TMR)
+1. Copy the `.xdc` file for the original ddr project into this directory (this will be modified for TMR - should rename it to indicate TMR)
 1. Run `pip install spydrnet networkx`
 1. In this new directory, download this zip file and extract: 
 [spydrnet-shrec-master.zip](https://github.com/byuccl/ddr_rowhammer/files/9531150/spydrnet-shrec-master.zip)
@@ -17,11 +18,8 @@
    * **TODO**: Why is `-e` needed on some systems?
 1. Navigate out of this repo and into the file 'spydrnet-shrec-master', run `pip install -e.` again (note that networkx is needed for this)
 1. Obtain either the .edf or .edn file for your project and place in the 'input_edifs' folder.  
-
-   (Open Vivado, then File>checkpoint>open, then open your project's .dcp file (in build>board_name>gateware if using litex), then File>Export>Export Netlist and hit 'ok'. A .edn file should be near your project folder)
-   
-   (When generating the project with Litex, we found that the edif file used a LUT with a clock, triplicating this and causing an error in the final implementation step. To fix this, in the main verilog file at the top, delete the first parameter text: `(* dont_touch = "true" *)`, then run synthesis, open synthesized design, then file>export>export netlist and 'ok')
-
+   * Open Vivado, then File>checkpoint>open, then open your project's .dcp file (in build>board_name>gateware if using litex),
+   * File>Export>Export Netlist and hit 'ok'. A .edn file should be near your project folder
 1. Now, navigate to the original directory you created and run `python3 ./generate_tmr_edifs.py`. This may take a while.
 1. Once done, open Vivado and create a new project (name it something like '<board_name> tmr')
   * Select Post-synthesis project
