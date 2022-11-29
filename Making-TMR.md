@@ -1,5 +1,6 @@
 # Building a TMR design
 
+1. Create the base VexRISCV project and make sure it works. This project will have the original files for the TMR process.
 1. Create a base new directory for the TMR project
    * **MJW**: I created a new virtual environment just to keep my main python installation clean
 1. Copy the `.xdc` file for the original ddr project into this directory (this will be modified for TMR)
