@@ -24,10 +24,10 @@
    * File>Export>Export Netlist and hit 'ok'. A .edn file should be near your project folder
 1. Now, navigate to the original directory you created and run `python3 ./generate_tmr_edifs.py`. This may take a while.
 1. Once done, open Vivado and create a new project (name it something like '<board_name> tmr')
-  * Select Post-synthesis project
-  * When it asks for a Netlist source, add the .edf file **from the output_edifs folder.**
-  * Add an xdc file as a constraint (from the original copied .xdc file)
-  * Select the correct part: `xc7a200tsbg484-1`
+   * Select Post-synthesis project
+   * When it asks for a Netlist source, add the .edf file **from the output_edifs folder.**
+   * Add an xdc file as a constraint (from the original copied .xdc file)
+   * Select the correct part: `xc7a200tsbg484-1`
 1. Modify the .xdc file as described below:
 
 (Litex generates an xdc file with the line:
