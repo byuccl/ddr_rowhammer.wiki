@@ -1,7 +1,8 @@
 # Building a TMR design
 
 1. Create the base VexRISCV project and make sure it works. This project will have the original files for the TMR process.
-  * When generating the project with Litex, we found that the edif file used a LUT with a clock, triplicating this and causing an error in the final implementation step. To fix this, in the main verilog file at the top, delete the first parameter text: `(* dont_touch = "true" *)`, then run synthesis, open synthesized design, then file>export>export netlist and 'ok')
+   * When generating the project with Litex, we found that the edif file used a LUT with a clock, triplicating this and causing an error in the final implementation step. To fix this, in the main verilog file at the top, delete the first parameter text: `(* dont_touch = "true" *)`, then run synthesis, open synthesized design, then file>export>export netlist and 'ok')
+   * **MJW**: I modified the lib.py file to not triplicate the inferred LUT for the clock (need to commit this to the repository)
 1. Create a base new directory for the TMR project
    * **MJW**: I created a new virtual environment just to keep my main python installation clean
 1. Copy the `.xdc` file for the original ddr project into this directory (this will be modified for TMR - should rename it to indicate TMR)
