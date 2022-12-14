@@ -1,6 +1,17 @@
 # DataBoard Bist
 
-The executable to run the bist on the antmicro data center ddr4 test board is in the data_board branch of this ddr_rowhammer repo. Here is a brief guide on how to run the BIST on this board from start to finish.
+The executable to run the bist on the antmicro data center ddr4 test board is in the data_board branch of this ddr_rowhammer repo. 
+
+### Changes
+
+Here are the few changes made to the branch 'data_board' compared to the branch 'beam-test':
+
+1. An SoC for the antmicro data board, similar to the SoC in Litex-boards, is used instead of build_soc.py, called antmicro_datacenter_ddr4_test_board.py, referenced in the makefile.
+2. The SoC has two changes: One of the SoC arguments sets cpu_type to minimal. (The default is standard otherwise.) The phy settings now have an argument that takes `write_latency_calibration = True` as well.
+
+### Setup
+
+Here is a brief guide on how to run the BIST on this board from start to finish.
 
 1. Clone this repository, navigate into the repository and checkout the branch data_board. ``` git checkout data_board ```
 2. Navigate to /beam-test/soc and run ```make deps```. This makefile does the following:
