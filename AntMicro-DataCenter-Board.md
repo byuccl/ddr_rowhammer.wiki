@@ -7,7 +7,7 @@ Micron/MTA18ASF2G72PZ-3G2R1VI (part number [decoder](https://media-www.micron.co
 * 18: Number of die
 * A: 1.2V
 * SF: FBGA w/Temp Sensor
-* 2G72: Module configuration
+* 2G72: Module configuration (depth, width): 2G x 72 bits or 2G x 8 bytes (w/ecc) = 16 GB
 * P: 288-pin RDIMM
 * Z: Commercial temp; Green; 1Rx8, 1Rx4, 2Rx4, 4Rx4, 8Rx4 RDIMM & LRDIMM
 * 3G2: DDR4-3200
