@@ -12,7 +12,12 @@ Micron/MTA18ASF2G72PZ-3G2R1VI (part number [decoder](https://media-www.micron.co
 * Z: Commercial temp; Green; 1Rx8, 1Rx4, 2Rx4, 4Rx4, 8Rx4 RDIMM & LRDIMM
 * 3G2: DDR4-3200
 * R: PCB version
-* 
+
+Memory notes:
+* Dual rank so we have 72 bits on each side of the DIMM
+* https://cmosedu.com/videos/s17/ecg721/DIMMs_for_DDR4.pdf
+* RDIMM
+
 
 
 
