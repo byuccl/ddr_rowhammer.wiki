@@ -17,6 +17,7 @@ Memory notes:
 * Dual rank so we have 72 bits on each side of the DIMM
 * https://cmosedu.com/videos/s17/ecg721/DIMMs_for_DDR4.pdf
 * RDIMM
+* [Datasheet](https://media-www.micron.com/-/media/client/global/documents/products/data-sheet/modules/rdimm/ddr4/asf18c2gx72pz.pdf?rev=6ef1f46c2b2e4e95824c859fd05c01b5)
 
 
 
