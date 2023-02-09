@@ -1,5 +1,22 @@
 
+## Memory Module
 
+Micron/MTA18ASF2G72PZ-3G2R1VI (part number [decoder](https://media-www.micron.com/-/media/client/global/documents/products/part-numbering-guide/numsdrammod.pdf?la=en&rev=79e3864cbeac4be190fa3c619a12bddb))
+* MT: Micron Technology
+* A: DDR4
+* 18: Number of die
+* A: 1.2V
+* SF: FBGA w/Temp Sensor
+* 2G72: Module configuration
+* P: 288-pin RDIMM
+* Z: Commercial temp; Green; 1Rx8, 1Rx4, 2Rx4, 4Rx4, 8Rx4 RDIMM & LRDIMM
+* 3G2: DDR4-3200
+* R: PCB version
+* 
+
+
+
+# Note from Peter
 
 Hi Mike 
 
