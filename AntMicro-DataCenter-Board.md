@@ -1,4 +1,6 @@
 
+[Schematic](https://github.com/antmicro/data-center-dram-tester/blob/main/doc/data-center-dram-tester.pdf)
+
 ## Memory Module
 
 Micron/MTA18ASF2G72PZ-3G2R1VI (part number [decoder](https://media-www.micron.com/-/media/client/global/documents/products/part-numbering-guide/numsdrammod.pdf?la=en&rev=79e3864cbeac4be190fa3c619a12bddb))
