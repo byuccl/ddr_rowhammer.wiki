@@ -21,7 +21,23 @@ Memory notes:
 * RDIMM
 * [Datasheet](https://media-www.micron.com/-/media/client/global/documents/products/data-sheet/modules/rdimm/ddr4/asf18c2gx72pz.pdf?rev=6ef1f46c2b2e4e95824c859fd05c01b5)
 
+## Components Impacted by Radiation
 
+* U19 (center)
+  * DQ12: 14
+  * DQ13: 159
+  * DQ14: 21
+  * DQ15: 166
+* U18 (left)
+  * DQ20: 25
+  * DQ21: 170
+  * DQ22: 32
+  * DQ23: 177
+* U20 (right)
+  * DQ4: 3
+  * DQ5: 148
+  * DQ6: 10
+  * DQ7: 155
 
 
 # Note from Peter
