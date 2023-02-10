@@ -24,20 +24,20 @@ Memory notes:
 ## Components Impacted by Radiation
 
 * U19 (center)
-  * DQ12: 14
-  * DQ13: 159
-  * DQ14: 21
-  * DQ15: 166
+  * DQ12: 14 (W4)
+  * DQ13: 159 (V4)
+  * DQ14: 21 (AA4)
+  * DQ15: 166 (AB4)
 * U18 (left)
-  * DQ20: 25
-  * DQ21: 170
-  * DQ22: 32
-  * DQ23: 177
-* U20 (right)
-  * DQ4: 3
-  * DQ5: 148
-  * DQ6: 10
-  * DQ7: 155
+  * DQ20: 25 (U1)
+  * DQ21: 170 (V2)
+  * DQ22: 32 (AB2)
+  * DQ23: 177 (AD1)
+* U20 (right) 
+  * DQ4: 3 (U7)
+  * DQ5: 148 (U6)
+  * DQ6: 10 (AA5) 
+  * DQ7: 155 (AB5)
 
 
 # Note from Peter
