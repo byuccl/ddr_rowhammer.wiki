@@ -4,7 +4,7 @@
 2. With the board plugged in, run the following commands:
 ```
 cd ./ddr_rowhammer
-git checkout beam-test-cahnged-bist
+git checkout beam-test-changed-bist
 cd beam-test/soc
 make load
 ```
