@@ -6,6 +6,7 @@
 cd ./ddr_rowhammer
 git checkout beam-test-changed-bist
 cd beam-test/soc
+make build
 make load
 ```
 
