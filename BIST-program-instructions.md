@@ -18,9 +18,9 @@ make load
 
 3. After the bitstream has loaded, source the virtual environment (run ```source env.sh```) and run the command ```litex_term /dev/ttyUSB```. (press tab to autocomplete, should be the second ttyUSB device that comes up ex. ttyUSB2.) Press enter if no ```litex>``` prompt appears for one to come up.
 
-4. The five commands added are ```sdram_bist_pat <32-bit value>```, ```sdram_bist_writer <length> <beginning_address>```, ```sdram_bist_reader <length> <beginning_address>```, ```sdram_bist_info```, and ```sdram_bist```.
+4. The five commands added are ```sdram_bist_pat <32-bit value>```, ```sdram_bist_writer <length> <beginning_address>```, ```sdram_bist_reader <length> <beginning_address>```, ```sdram_bist_info```, and ```sdram_bist```. For information on any of these, type in the command with no arguments and press enter.
 * Run ```sdram_bist_pat``` with a pattern for the argument (for example, ```sdram_bist_pat 0xa5a5a5a5```). This value will be duplicated and concatenated to fit the dram data width.
 * Run ```sdram_bist_info``` to get the number of bits in the address width and data width.
 * Run ```sdram_bist_writer``` to write the pattern set in ```sdram_bist_pat``` to the DRAM. The first argument is the starting address, and the second is the number of addresses past the starting address. (For example, ```sdram_bist_writer 0x0 0xffff``` will write the pattern set in sdram_bist_pat to addresses 0x0 - 0xffff).
 * Run ```sdram_bist_reader``` to run a checker that reads the data back and checks that it matches the data set in ```sdram_bist_pat```. The first argument is the starting address, and the second is the number of addresses to read past the starting address. (For example, ```sdram_bist_reader 0x0 0xffff``` will check the data in addresses 0x0 and 0xffff.)
-* Run ```sdram_bist```
+* Run ```sdram_bist``` to run a continuous bist function. The first argument is the number of DRAM data words to write. The second is the number of clock cycles to have the BIST delay. The third is the address mode: 0 for set address mode, 1 for increment address mode. The fourth is the writer mode: 0 for write once read always and 1 for write / read always.
