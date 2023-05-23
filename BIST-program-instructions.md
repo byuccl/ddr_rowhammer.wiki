@@ -8,7 +8,7 @@ git checkout beam-test-changed-bist
 cd beam-test/soc
 ```
 
-Note: If the default location of Vivado is not ```/tools/Xilinx/Vivado```, find the directory Vivado is installed, and run the command ```export TARGET={}/Vivado```, where {} is the location of Vivado.
+Note: If the default location of Vivado is not ```/tools/Xilinx/Vivado```, find the directory Vivado is installed, and run the command ```export VIVADO_LOCATION={}/Vivado```, where {} is the location of Vivado.
 
 Once this is set up, run the commands:
 ```
