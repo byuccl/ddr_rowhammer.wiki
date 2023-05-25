@@ -1,5 +1,7 @@
 # Building a TMR design
 
+## Nexys Video Board
+
 1. Create the base VexRISCV project and make sure it works. This project will have the original files for the TMR process.
    * When generating the project with Litex, we found that the edif file used a LUT with a clock, triplicating this and causing an error in the final implementation step. To fix this, in the main verilog file at the top, delete the first parameter text: `(* dont_touch = "true" *)`, then run synthesis, open synthesized design, then file>export>export netlist and 'ok')
    * **MJW**: I modified the lib.py file to not triplicate the inferred LUT for the clock (need to commit this to the repository)
@@ -47,5 +49,40 @@ set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_
 ```
 
 13. With the project created, run implementation and generate the bitstream. Once this finishes, go to File>Export>Export Bitstream File. Name it and save it somewhere memorable.
+
+    (If the project doesn't meet timing restraints, try rerunning implementation with the Extra Timing Opt stragegy: Go to tools>settings>Implementation and under the heading Settings where it says 'Strategy:', select Performance_ExtraTimingOpt..., then hit 'apply', then 'ok' and run Implementation)
+
+## Antmicro Data Center Board
+
+# Building a TMR design
+
+1. Create the base VexRISCV project and make sure it works. This project will have the original files for the TMR process.
+   * The clock frequency may be too high for TMR. The default sys clock frequency is 100 MHz. This can be changed with the `--sys-clk-freq SYS_CLK_FREQ` flag
+1. Create a base new directory for the TMR project
+   * **MJW**: I created a new virtual environment just to keep my main python installation clean
+1. Copy the `.xdc` file for the original ddr project into this directory (should rename it to indicate TMR)
+1. Run `pip install spydrnet networkx`
+1. In this new directory, download this zip file and extract: 
+[spydrnet-shrec-master.zip](https://github.com/byuccl/ddr_rowhammer/files/9531150/spydrnet-shrec-master.zip)
+   * (Make sure the folder spydrnet-shrec-master isn't contained in another folder of a similar name.)
+   * **TODO**: Figure out which commit this relates to so we can extract from a commit rather than a zip file
+1. Also obtain the python scripts ['generate_tmr_edifs.py' and 'lib.py' and put these in the directory.](https://github.com/byuccl/ddr_rowhammer/files/9531149/pythonscripts.zip)
+   * If using the antmicro databoard, in lib.py, add the following arguments to the variable "hinstances_to_replicate", a python list on line 28: 'OBUFT', 'PLLE2_ADV'
+1. Clone this repository into the directory: https://github.com/byuccl/spydrnet-tmr
+   * `git clone git@github.com:byuccl/spydrnet-tmr.git`
+1. Create two new folders in the directory, called 'input_edifs' and 'output_edifs'
+1. Navigate into the repo 'spydrnet-tmr' and run the command `pip install -e .`.
+   * **TODO**: Why is `-e` needed on some systems?
+1. Navigate out of this repo and into the file 'spydrnet-shrec-master', run `pip install -e.` again (note that networkx is needed for this)
+1. Obtain either the .edf or .edn file for your project and place in the 'input_edifs' folder.  
+   * Open Vivado, then File>checkpoint>open, then open your project's .dcp file (in build>board_name>gateware if using litex),
+   * File>Export>Export Netlist and hit 'ok'. A .edn file should be near your project folder
+1. Now, navigate to the original directory you created and run `python3 ./generate_tmr_edifs.py`. This may take a while.
+1. Once done, open Vivado and create a new project (name it something like '<board_name> tmr')
+   * Select Post-synthesis project
+   * When it asks for a Netlist source, add the .edf file **from the output_edifs folder.**
+   * Add an xdc file as a constraint (from the original copied .xdc file)
+   * Select the correct part: `xc7k160tffg676-1`
+1. With the project created, run implementation and generate the bitstream. Once this finishes, go to File>Export>Export Bitstream File. Name it and save it somewhere memorable.
 
     (If the project doesn't meet timing restraints, try rerunning implementation with the Extra Timing Opt stragegy: Go to tools>settings>Implementation and under the heading Settings where it says 'Strategy:', select Performance_ExtraTimingOpt..., then hit 'apply', then 'ok' and run Implementation)
