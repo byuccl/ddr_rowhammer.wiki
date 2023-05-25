@@ -54,8 +54,6 @@ set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_
 
 ## Antmicro Data Center Board
 
-# Building a TMR design
-
 1. Create the base VexRISCV project and make sure it works. This project will have the original files for the TMR process.
    * The clock frequency may be too high for TMR. The default sys clock frequency is 100 MHz. This can be changed with the `--sys-clk-freq SYS_CLK_FREQ` flag
 1. Create a base new directory for the TMR project
