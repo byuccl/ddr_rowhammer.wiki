@@ -16,6 +16,8 @@ make build
 make load
 ```
 
+Note: If switching branches, run ```make clean``` beforehand to deinit the submodules.
+
 3. After the bitstream has loaded, source the virtual environment (run ```source env.sh```) and run the command ```litex_term /dev/ttyUSB```. (press tab to autocomplete, should be the second ttyUSB device that comes up ex. ttyUSB2.) Press enter if no ```litex>``` prompt appears for one to come up.
 
 4. The five commands added are ```sdram_bist_pat <32-bit value>```, ```sdram_bist_writer <length> <beginning_address>```, ```sdram_bist_reader <length> <beginning_address>```, ```sdram_bist_info```, and ```sdram_bist```. For information on any of these, type in the command with no arguments and press enter.
