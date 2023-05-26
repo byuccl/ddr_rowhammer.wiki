@@ -58,7 +58,7 @@ set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_
 1. Create the base VexRISCV project and make sure it works. This project will have the original files for the TMR process.
    * This is the original project created by litex. When the bit-stream is built, the files necessary for the TMR process are found in the `build` directory, automatically created in the location where the executable was run. Specifically, the files are found in ```build>antmicro_datacenter_ddr4_test_board>gateware```, where the Vivado project is located. Make sure these files exist before moving on to the next steps.
    * The clock frequency may be too high for TMR. The default sys clock frequency is 100 MHz. This can be changed with the `--sys-clk-freq SYS_CLK_FREQ` flag
-1. Create a base new directory for the TMR project
+1. Create a base new directory; this will eventually hold everything you need for the TMR project
    * **MJW**: I created a new virtual environment just to keep my main python installation clean
 1. Copy the `.xdc` file for the original ddr project into this directory (should rename it to indicate TMR)
 1. Run `pip install spydrnet networkx`
