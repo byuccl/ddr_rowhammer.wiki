@@ -18,7 +18,7 @@
 1. Also obtain the python scripts ['generate_tmr_edifs.py' and 'lib.py' and put these in the directory.](https://github.com/byuccl/ddr_rowhammer/files/9531149/pythonscripts.zip)
 1. Clone this repository into the directory: https://github.com/byuccl/spydrnet-tmr
    * `git clone git@github.com:byuccl/spydrnet-tmr.git`
-1. Create two new folders in the directory, called 'input_edifs' and 'output_edifs'
+1. Create two new folders in the directory, called 'input_edifs' and 'output_edifs'. (This MUST be spelled this way; check for exact spelling.)
 1. Navigate into the repo 'spydrnet-tmr' and run the command `pip install -e .`.
    * **TODO**: Why is `-e` needed on some systems?
 1. Navigate out of this repo and into the file 'spydrnet-shrec-master', run `pip install -e.` again (note that networkx is needed for this)
@@ -70,7 +70,7 @@ set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_
    * If using the antmicro databoard, make some changes to lib.py: Add the following arguments to the variable "hinstances_to_replicate", a python list on line 28: 'OBUFT', 'PLLE2_ADV'
 1. Clone this repository into the directory: https://github.com/byuccl/spydrnet-tmr
    * `git clone git@github.com:byuccl/spydrnet-tmr.git`
-1. Create two new folders in the directory, called 'input_edifs' and 'output_edifs'
+1. Create two new folders in the directory, called 'input_edifs' and 'output_edifs'. (This MUST be spelled this way; check for exact spelling.)
 1. Navigate into the repo 'spydrnet-tmr' and run the command `pip install -e .`.
    * **TODO**: Why is `-e` needed on some systems?
 1. Navigate out of this repo and into the file 'spydrnet-shrec-master', run `pip install -e.` again (note that networkx is needed for this)
