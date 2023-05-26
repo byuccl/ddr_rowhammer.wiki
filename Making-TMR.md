@@ -11,7 +11,7 @@
    * **MJW**: I created a new virtual environment just to keep my main python installation clean
 1. Copy the `.xdc` file for the original ddr project, and place it into into this directory (this will be modified for TMR - should rename it to indicate TMR)
 1. In a linux terminal, run `pip install spydrnet networkx`
-1. In this new directory, download this zip file and extract: 
+1. Download this zip file, place in this new base directory created, and extract it into this base directory: 
 [spydrnet-shrec-master.zip](https://github.com/byuccl/ddr_rowhammer/files/9531150/spydrnet-shrec-master.zip)
    * (Make sure the folder spydrnet-shrec-master isn't contained in another folder of a similar name.)
    * **TODO**: Figure out which commit this relates to so we can extract from a commit rather than a zip file
@@ -62,7 +62,7 @@ set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_
    * **MJW**: I created a new virtual environment just to keep my main python installation clean
 1. Copy the `.xdc` file for the original ddr project, and place it into this directory (should rename it to indicate TMR)
 1. In a linux terminal, run `pip install spydrnet networkx`
-1. In this new directory, download this zip file and extract: 
+1. Download this zip file, place in this new base directory created, and extract it into this base directory: 
 [spydrnet-shrec-master.zip](https://github.com/byuccl/ddr_rowhammer/files/9531150/spydrnet-shrec-master.zip)
    * (Make sure the folder spydrnet-shrec-master isn't contained in another folder of a similar name.)
    * **TODO**: Figure out which commit this relates to so we can extract from a commit rather than a zip file
