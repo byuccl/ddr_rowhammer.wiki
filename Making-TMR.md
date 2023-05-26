@@ -3,6 +3,7 @@
 ## Nexys Video Board
 
 1. Create the base VexRISCV project and make sure it works. This project will have the original files for the TMR process.
+   * This is the original project created by litex. When the bit-stream is built, the files necessary for the TMR process are found in the `build` directory, automatically created in the location where the executable was run. Specifically, the files are found in ```build>digilent_nexys_video>gateware```, where the Vivado project is located. Make sure these files exist before moving on to the next steps.
    * When generating the project with Litex, we found that the edif file used a LUT with a clock, triplicating this and causing an error in the final implementation step. To fix this, in the main verilog file at the top, delete the first parameter text: `(* dont_touch = "true" *)`, then run synthesis, open synthesized design, then file>export>export netlist and 'ok')
    * **MJW**: I modified the lib.py file to not triplicate the inferred LUT for the clock (need to commit this to the repository)
    * The clock frequency may be too high for TMR. The default sys clock frequency is 100 MHz. This can be changed with the `--sys-clk-freq SYS_CLK_FREQ` flag
@@ -55,6 +56,7 @@ set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_
 ## Antmicro Data Center Board
 
 1. Create the base VexRISCV project and make sure it works. This project will have the original files for the TMR process.
+   * This is the original project created by litex. When the bit-stream is built, the files necessary for the TMR process are found in the `build` directory, automatically created in the location where the executable was run. Specifically, the files are found in ```build>antmicro_datacenter_ddr4_test_board>gateware```, where the Vivado project is located. Make sure these files exist before moving on to the next steps.
    * The clock frequency may be too high for TMR. The default sys clock frequency is 100 MHz. This can be changed with the `--sys-clk-freq SYS_CLK_FREQ` flag
 1. Create a base new directory for the TMR project
    * **MJW**: I created a new virtual environment just to keep my main python installation clean
