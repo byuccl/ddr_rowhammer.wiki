@@ -21,7 +21,7 @@
 1. Create two new folders in the directory, called 'input_edifs' and 'output_edifs'. (This MUST be spelled this way; check for exact spelling.)
 1. In the linux terminal, navigate into the repo 'spydrnet-tmr' and run the command `pip install -e .`.
    * **TODO**: Why is `-e` needed on some systems?
-1. Navigate out of this repo and into the file 'spydrnet-shrec-master', run `pip install -e.` again (note that networkx is needed for this)
+1. Navigate out of this repo and into the repo 'spydrnet-shrec-master', run `pip install -e.` again (note that networkx is needed for this)
 1. Obtain either the .edf or .edn file for your project and place in the 'input_edifs' folder.  
    * Open Vivado, then File>checkpoint>open, then open your project's .dcp file (in build>board_name>gateware if using litex),
    * File>Export>Export Netlist and hit 'ok'. A .edn file should be near your project folder
@@ -73,7 +73,7 @@ set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_
 1. Create two new folders in the directory, called 'input_edifs' and 'output_edifs'. (This MUST be spelled this way; check for exact spelling.)
 1. In the linux terminal, navigate into the repo 'spydrnet-tmr' and run the command `pip install -e .`.
    * **TODO**: Why is `-e` needed on some systems?
-1. Navigate out of this repo and into the file 'spydrnet-shrec-master', run `pip install -e.` again (note that networkx is needed for this)
+1. Navigate out of this repo and into the repo 'spydrnet-shrec-master', run `pip install -e.` again (note that networkx is needed for this)
 1. Obtain either the .edf or .edn file for your project and place in the 'input_edifs' folder.  
    * Open Vivado, then File>checkpoint>open, then open your project's .dcp file (in build>board_name>gateware if using litex),
    * File>Export>Export Netlist and hit 'ok'. A .edn file should be near your project folder
