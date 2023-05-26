@@ -1,4 +1,4 @@
-**Note: These instructions will be separated into a "Quick setup" section and a "Manual" section. There are makefiles to set up both projects; the manual section will be written if it is desired to build the project without one.***
+**Note: These instructions will be separated into a "Quick setup" section and a "Manual" section. There are makefiles to set up both projects; the manual section will be written if it is desired to build the project without one.**
 
 ## Quick setup
 
