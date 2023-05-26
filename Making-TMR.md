@@ -23,7 +23,7 @@
    * **TODO**: Why is `-e` needed on some systems?
 1. Navigate out of this repo and into the repo 'spydrnet-shrec-master', run `pip install -e.` again (note that networkx is needed for this)
 1. Obtain either the .edf or .edn file for your project and place in the 'input_edifs' folder.  
-   * Open Vivado, then File>checkpoint>open, then open your project's .dcp file (in build>board_name>gateware if using litex),
+   * This will need to be created by opening the project in Vivado. Open Vivado, then File>checkpoint>open, then open your project's .dcp file (in build>board_name>gateware if using litex),
    * File>Export>Export Netlist and hit 'ok'. A .edn file should be near your project folder
 1. Now, navigate to the original directory you created and run `python3 ./generate_tmr_edifs.py`. This may take a while.
 1. Once done, open Vivado and create a new project (name it something like '<board_name> tmr')
@@ -75,7 +75,7 @@ set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_
    * **TODO**: Why is `-e` needed on some systems?
 1. Navigate out of this repo and into the repo 'spydrnet-shrec-master', run `pip install -e.` again (note that networkx is needed for this)
 1. Obtain either the .edf or .edn file for your project and place in the 'input_edifs' folder.  
-   * Open Vivado, then File>checkpoint>open, then open your project's .dcp file (in build>board_name>gateware if using litex),
+   * This will need to be created by opening the project in Vivado. Open Vivado, then File>checkpoint>open, then open your project's .dcp file (in build>board_name>gateware if using litex),
    * File>Export>Export Netlist and hit 'ok'. A .edn file should be near your project folder
 1. Now, navigate to the original directory you created and run `python3 ./generate_tmr_edifs.py`. This may take a while.
 1. Once done, open Vivado and create a new project (name it something like '<board_name> tmr')
