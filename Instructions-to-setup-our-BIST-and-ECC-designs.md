@@ -1,4 +1,4 @@
-**Note: These instructions will be separated into a "Quick setup" section and a "Manual" section. There are makefiles to set up both projects; the manual section will be setup just in case these don't run properly for whatever reason.**
+**Note: These instructions will be separated into a "Quick setup" section and a "Manual" section. There are makefiles to set up both projects; the manual section will be written if it is desired to build the project without one.***
 
 ## Quick setup
 
@@ -31,3 +31,26 @@ Note: If switching branches, run ```make clean``` beforehand to deinit the submo
 * Run ```sdram_bist_writer``` to write the pattern set in ```sdram_bist_pat``` to the DRAM. The first argument is the starting address, and the second is the number of addresses past the starting address. (For example, ```sdram_bist_writer 0x0 0xffff``` will write the pattern set in sdram_bist_pat to addresses 0x0 - 0xffff).
 * Run ```sdram_bist_reader``` to run a checker that reads the data back and checks that it matches the data set in ```sdram_bist_pat```. The first argument is the starting address, and the second is the number of addresses to read past the starting address. (For example, ```sdram_bist_reader 0x0 0xffff``` will check the data in addresses 0x0 and 0xffff.)
 * Run ```sdram_bist``` to run a continuous bist function. The first argument is the number of DRAM data words to write. The second is the number of clock cycles to have the BIST delay. The third is the address mode: 0 for set address mode, 1 for increment address mode. The fourth is the writer mode: 0 for write once read always and 1 for write / read always. (For example, ```sdram_bist 0xffff 10000000 1 1```)
+
+
+### Setting up our ECC project
+
+1. Clone this repository 
+```git clone https://github.com/byuccl/ddr_rowhammer```
+
+2. Run the following commands:
+```
+cd ./ddr_rowhammer
+git checkout ecc_build
+cd beam-test/soc
+```
+
+Note: If the default location of Vivado is not ```/tools/Xilinx/Vivado```, find the directory Vivado is installed, and run the command ```export VIVADO_LOCATION={}/Vivado```, where {} is the location of Vivado.
+
+
+Here are the makefile commands to use after the Vivado path has been set:
+* ```make deps```: This will install litex and all its submoduled repositories in a virtual environment with our forked litex and litedram repositories containing our BIST designs. To use the litex version setup in this virtual environment, run ```source env.sh```.
+* ```make build```: This will setup litex and all the submodules as described above and use Litex to generate a bitstream located in build>antmicro_datacenter_ddr4_test_board>gateware. 
+* ```make load```: Only to be used after the bitstream has been generated, this will load the bitstream to the board. (Make sure the board is plugged in.)
+
+Note: If switching branches, run ```make clean``` beforehand to deinit the submodules.
