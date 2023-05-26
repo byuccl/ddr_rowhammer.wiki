@@ -1,7 +1,13 @@
+**Note: These instructions will be separated into a "Quick setup" section and a "Manual" section. There are makefiles to set up both projects; the manual section will be setup just in case these don't run properly for whatever reason.**
+
+## Quick setup
+
+### Setting up our BIST project
+
 1. Clone this repository 
 ```git clone https://github.com/byuccl/ddr_rowhammer```
 
-2. With the board plugged in, run the following commands:
+2. Run the following commands:
 ```
 cd ./ddr_rowhammer
 git checkout beam-test-changed-bist
@@ -10,7 +16,8 @@ cd beam-test/soc
 
 Note: If the default location of Vivado is not ```/tools/Xilinx/Vivado```, find the directory Vivado is installed, and run the command ```export VIVADO_LOCATION={}/Vivado```, where {} is the location of Vivado.
 
-Once this is set up, run the commands:
+Here are the makefile commands to use after the Vivado path has been set:
+```make build``
 ```
 make build
 make load
