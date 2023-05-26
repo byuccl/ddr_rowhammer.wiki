@@ -26,7 +26,9 @@
    * This will need to be created by opening the project in Vivado. Open Vivado, then File>checkpoint>open, then open your project's .dcp file (in build>board_name>gateware if using litex),
    * File>Export>Export Netlist and hit 'ok'. A .edn file should be near your project folder
 1. Now, in the linux terminal again, navigate to the original directory you created and run `python3 ./generate_tmr_edifs.py`. This may take a while.
-1. Once done, open Vivado and create a new project (name it something like '<board_name> tmr')
+1. Once done, create a new, separate directory to place a new Vivado project in. Open Vivado and create a new project.
+   * Name it something like <board_name>_tmr.
+   * Select the location of the project to be in this new directory.
    * Select Post-synthesis project
    * When it asks for a Netlist source, add the .edf file **from the output_edifs folder.**
    * Add an xdc file as a constraint (from the original copied .xdc file)
@@ -78,7 +80,9 @@ set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_
    * This will need to be created by opening the project in Vivado. Open Vivado, then File>checkpoint>open, then open your project's .dcp file (in build>board_name>gateware if using litex),
    * File>Export>Export Netlist and hit 'ok'. A .edn file should be near your project folder
 1. Now, in the linux terminal again, navigate to the original directory you created and run `python3 ./generate_tmr_edifs.py`. This may take a while.
-1. Once done, open Vivado and create a new project (name it something like '<board_name> tmr')
+1. Once done, create a new, separate directory to place a new Vivado project in. Open Vivado and create a new project.
+   * Name it something like <board_name>_tmr.
+   * Select the location of the project to be in this new directory.
    * Select Post-synthesis project
    * When it asks for a Netlist source, add the .edf file **from the output_edifs folder.**
    * Add an xdc file as a constraint (from the original copied .xdc file)
