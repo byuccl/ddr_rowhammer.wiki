@@ -56,7 +56,7 @@ Here are the makefile commands to use after the Vivado path has been set:
 Note: If switching branches, run ```make clean``` beforehand to deinit the submodules.
 
 Things to note about this SoC:
-0xf0003800 is the ecc_enable register (should be 1 by default, should remain 1 the entire test to enable error correction in ecc reads)
-0xf0003804 is the ecc_clear register. If this is set high, the sec/ded error counts will clear to 0.
-0xf0003808 is the ecc_sec_error counter.
-0xf000380c is the ecc_ded_error counter.
+* 0xf0003800 is the ecc_enable register (should be 1 by default, should remain 1 the entire test to enable error correction in ecc reads)
+* 0xf0003804 is the ecc_clear register. If this is set high, the sec/ded error counts will clear to 0.
+* 0xf0003808 is the ecc_sec_error counter.
+* 0xf000380c is the ecc_ded_error counter.
