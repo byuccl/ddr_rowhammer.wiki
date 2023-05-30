@@ -8,4 +8,5 @@
 You can find these files at ./ddr_rowhammer/beam-test/soc/linux-on-litex-vexriscv/images
 if any of the files are not there then go to [Linux-on-litex hub](https://github.com/litex-hub/linux-on-litex-vexriscv/issues/164) and download [linux-on-litex-zip](https://github.com/litex-hub/linux-on-litex-vexriscv/files/8331338/linux_2022_03_23.zip) and get the files from there after extracting it. 
 
-2. Now, to run linux on the board, ```source env.sh``` and then run ```litex_term /dev/ttyUSBx``` x being 1, 2, or 3
+2. Disconnect the SD-card from the computer and connect it on the board
+3. Now, to run linux on the board, ```source env.sh``` and then run ```litex_term /dev/ttyUSBx``` x being 1, 2, or 3
