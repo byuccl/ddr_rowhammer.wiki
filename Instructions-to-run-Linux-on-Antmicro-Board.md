@@ -1,0 +1,11 @@
+1. After setting up the ECC designs following [Setup ECC Design](https://github.com/byuccl/ddr_rowhammer/wiki/Instructions-to-setup-our-ECC-designs), you need to add the following files to the SD-card:
+* boot.json
+* Image
+* opensbi.bin
+* rootfs.cpio
+* rv32.dtb
+
+You can find these files at ./ddr_rowhammer/beam-test/soc/linux-on-litex-vexriscv/images
+if any of the files are not there then go to [Linux-on-litex hub](https://github.com/litex-hub/linux-on-litex-vexriscv/issues/164) and download [linux-on-litex-zip](https://github.com/litex-hub/linux-on-litex-vexriscv/files/8331338/linux_2022_03_23.zip) and get the files from there after extracting it. 
+
+2. Now, to run linux on the board, ```source env.sh``` and then run ```litex_term /dev/ttyUSBx``` x being 1, 2, or 3
