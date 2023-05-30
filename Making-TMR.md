@@ -69,7 +69,7 @@ set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_
    * (Make sure the folder spydrnet-shrec-master isn't contained in another folder of a similar name.)
    * **TODO**: Figure out which commit this relates to so we can extract from a commit rather than a zip file
 1. Also obtain the python scripts ['generate_tmr_edifs.py' and 'lib.py' and put these in the directory.](https://github.com/byuccl/ddr_rowhammer/files/9531149/pythonscripts.zip)
-   * If using the antmicro databoard, make some changes to lib.py: Add the following arguments to the variable "hinstances_to_replicate", a python list on line 28: 'OBUFT', 'PLLE2_ADV'
+   * If using the antmicro databoard, make some changes to lib.py: Add the following arguments to the variable "hinstances_to_replicate", a python list on line 28: 'OBUFT', 'PLLE2_ADV' and remove 'IDELAYCTRL'
 1. Clone this repository into the directory: https://github.com/byuccl/spydrnet-tmr
    * `git clone git@github.com:byuccl/spydrnet-tmr.git`
 1. Create two new folders in the directory, called 'input_edifs' and 'output_edifs'. (This MUST be spelled this way; check for exact spelling.)
@@ -85,7 +85,7 @@ set_clock_groups -group [get_clocks -include_generated_clocks -of [get_nets sys_
    * Select the location of the project to be in this new directory.
    * Select Post-synthesis project
    * When it asks for a Netlist source, add the .edf file **from the output_edifs folder.**
-   * Add an xdc file as a constraint (from the original copied .xdc file)
+   * Add an xdc file as a constraint (from the original copied .xdc file) -- There is a chance that there would be critical warnings from the clock after the implementation, comment out the lines that create the clk with eth. If you are using the linux-on-litex version, then comment out lines 853 - 861
    * Select the correct part: `xc7k160tffg676-1`
 1. With the project created, run implementation and generate the bitstream. Once this finishes, go to File>Export>Export Bitstream File. Name it and save it somewhere memorable.
 
