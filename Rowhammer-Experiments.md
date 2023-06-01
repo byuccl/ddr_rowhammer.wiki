@@ -16,3 +16,4 @@ What happened, any problems,
 
 
 # Notes and Issues
+The Rowhammer-test gets stuck when running a command with --no-refresh. This is an issue that has been posted on the rowhammer-tester github last week (5/22-26) so wait until the problem is fixed
