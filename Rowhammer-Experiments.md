@@ -178,3 +178,5 @@ The Rowhammer-test gets stuck when running a command with --no-refresh. This is 
 There are 2 versions of the rowhammer script: 
 * rowhammer.py: uses regular memory access via EtherBone to fill/check the memory (slower)
 * hw_rowhammer.py: BIST blocks will be used to fill/check the memory (much faster, but with some limitations regarding fill pattern)
+
+There is a directory titled playbook in the rowhammer_tester that contains some configurations for rowhammer tests, you can learn how to write such configurations and try new ones. More information on that found at: [Rowhammer playbook](https://rowhammer-tester.readthedocs.io/en/latest/playbook.html#payload)
