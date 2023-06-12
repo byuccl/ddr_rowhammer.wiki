@@ -52,6 +52,8 @@ Returned status OK as there were no errors
 
 * ```python hw_rowhammer.py --pattern 01_in_row --all-rows --nrows 256 --read_count_range 10e4 10e6 20e4```
 
+This command selects all row pairs (from 0 to nrows - 1) and perform a set of tests for different read count values, starting from 10e4 and ending at 10e6 with a step of 20e4. It returned OK as there were no errors found. 
+
 ***
 
 **Date: 06/08/2023**
