@@ -23,18 +23,7 @@ To check that everything is fine, run ```make test```
 
 If everything is fine, then move to the following steps:
 
-4. After connecting the board to the computer with the ethernet connection, follow the instructions in this page: 
-[Network Notes](https://github.com/byuccl/ddr_rowhammer/tree/main/beam-test/network_notes)
-
-5. To get the server running, in the rowhammer-tester directory run the commands:
-
-	```source venv/bin/activate```
-
-	```make srv ```
-
-If you get an error while making the server, keep following these steps either way
-
-6. In a different terminal, in the rowhammer-tester directory run the following commands: 
+4. In the rowhammer-tester directory run the following commands: 
 
 	```export TARGET=arty ```
 
@@ -42,12 +31,20 @@ If you get an error while making the server, keep following these steps either w
 
 If the board used is the antmicro board, use ddr4_datacenter_test_board instead of arty 
 
-7. After the build is done, upload the bit stream to the board by running the command 
+5. After the build is done, upload the bit stream to the board by running the command 
 	```make upload```
 
-If the ethernet connection is not working then retry the steps in step 4
+6. After connecting the board to the computer with the ethernet connection, follow the instructions in this page: 
+[Network Notes](https://github.com/byuccl/ddr_rowhammer/tree/main/beam-test/network_notes)
 
-8. In the rowhammer-tester directory follow the following commands to make sure everything is working fine:
+7. To get the server running, in the rowhammer-tester directory run the commands:
+
+	```source venv/bin/activate```
+
+	```make srv ```
+
+
+8. In a new terminal, open the rowhammer-tester directory and follow the following commands to make sure everything is working fine:
 
 	```source venv/bin/activate```
 
