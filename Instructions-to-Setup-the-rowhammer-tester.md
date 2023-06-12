@@ -43,6 +43,11 @@ If the board used is the antmicro board, use ddr4_datacenter_test_board instead 
 
 	```make srv ```
 
+if there is a problem making the server, try the following command: 
+
+       sudo ip addr add 192.168.100.2/24 dev fpga0
+
+       make srv
 
 8. In a new terminal, open the rowhammer-tester directory and follow the following commands to make sure everything is working fine:
 
