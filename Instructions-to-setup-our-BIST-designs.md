@@ -1,4 +1,6 @@
+## Presentation
 
+[LiteDRAM Modified BIST Documentation.pptx](https://github.com/byuccl/ddr_rowhammer/files/11739407/LiteDRAM.Modified.BIST.Documentation.pptx)
 
 ## Quick setup
 
