@@ -29,6 +29,32 @@ This command kept breaking because the no-refresh command is broken. It gets stu
 
 Sample experiment:
 
+**Date: 06/14/2023**
+* ```python rowhammer.py --nrows 512 --read_count 10e6 --pattern 01_in_row --row-pairs const --const-rows-pair 12 15 --bank 2```
+
+Returned status OK as there were no errors 
+
+* ``` python rowhammer.py --nrow 512 --read_count 10e7 --pattern 01_in_row --row-pairs const --const-rows-pair 21 23 --bank 3 ```
+
+Returned status OK as there were no errors 
+
+* ``` python rowhammer.py --nrow 1024 --read_count 10e8 --pattern 01_in_row --row-pairs const --const-rows-pair 27 29 --bank 4 ```
+
+Returned status OK as there were no errors 
+
+* ``` python hw_rowhammer.py --nrow 1024 --read_count 10e9 --pattern 01_in_row --row-pairs const --const-rows-pair 27 29 --bank 4 ```
+
+Returned status OK as there were no errors 
+
+* ``` python hw_rowhammer.py --pattern 01_in_row --all-rows --start-row 3 --nrows 60 --row-jump 5 --read_count 10e4```
+
+Returned status OK as there were no errors
+
+* ``` python rowhammer.py --pattern 01_in_row --all-rows --start-row 2 --nrows 80 --row-jump 3 --read_count 10e6 --bank 4```
+
+Returned status OK as there were no errors
+***
+
 **Date: 06/09/2023**
 * ```python hw_rowhammer.py --row-pairs random --start-row 10 --nrows 20```
 
