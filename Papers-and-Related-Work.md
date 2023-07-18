@@ -3,4 +3,18 @@ Put links to papers here:
 * [Here is Steve’s paper on bleeddown patterns and stuck bits](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4638613)
 * [Here is Steve’s paper on DRAM](https://dataverse.jpl.nasa.gov/file.xhtml?fileId=54077&version=1.0)
 
+* [BLACKSMITH: Scalable Row Hammering in the Frequency Domain](https://comsec.ethz.ch/wp-content/files/blacksmith_sp22.pdf)
+* [TWiCe: Preventing Row-hammering by Exploiting Time Window Counters](https://bpb-us-w2.wpmucdn.com/sites.coecis.cornell.edu/dist/7/89/files/2019/06/isca19-334.pdf)
+* [RowHammer: A Retrospective](https://people.inf.ethz.ch/omutlu/pub/RowHammer-Retrospective_ieee_tcad19-official.pdf)
+* [Fundamentally Understanding and Solving RowHammer](https://arxiv.org/pdf/2211.07613.pdf)
+* [CSI:Rowhammer – Cryptographic Security and Integrity against Rowhammer](https://gruss.cc/files/csirowhammer.pdf)
+* [Hydra: Enabling Low-Overhead Mitigation of Row-Hammer at Ultra-Low Thresholds via Hybrid Tracking](https://memlab.ece.gatech.edu/papers/ISCA_2022_1.pdf)
+* [Revisiting RowHammer: An Experimental Analysis of Modern DRAM Devices and Mitigation Techniques](https://loisorosa.github.io/files/pdf/revisiting_rowhammer.pdf)
+* [Flipping Bits in Memory Without Accessing Them: An Experimental Study of DRAM Disturbance Errors](https://research.ece.cmu.edu/safari/pubs/kim-isca14.pdf)
 DDR3 HI sat XS is ~1e-13 cm2/bit which puts neutron XS ~1E-20 cm2/bit.
+
+
+### Talks
+* [The Story of Rowhammer - Secure Hardware, Architectures, and Operating Systems Keynote - Onur Mutlu](https://www.youtube.com/watch?v=sgd7PHQQ1AI)
+
+* [Exploiting the DRAm Rowhammer Bug to gain Kernel Privileges – Mark Seaborn & Halvar Flake (Project Zero) - 2015](https://www.youtube.com/watch?v=0U7511Fb4to)
