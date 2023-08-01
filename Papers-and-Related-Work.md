@@ -1,7 +1,5 @@
 Put links to papers here:
 
-* [Here is Steve’s paper on bleeddown patterns and stuck bits](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4638613)
-* [Here is Steve’s paper on DRAM](https://dataverse.jpl.nasa.gov/file.xhtml?fileId=54077&version=1.0)
 
 * [BLACKSMITH: Scalable Row Hammering in the Frequency Domain](https://comsec.ethz.ch/wp-content/files/blacksmith_sp22.pdf)
 * [TWiCe: Preventing Row-hammering by Exploiting Time Window Counters](https://bpb-us-w2.wpmucdn.com/sites.coecis.cornell.edu/dist/7/89/files/2019/06/isca19-334.pdf)
@@ -15,7 +13,8 @@ Put links to papers here:
 * [Study of proton radiation effect to row hammer fault in DDR4 SDRAMs](https://www.sciencedirect.com/science/article/pii/S0026271417305474?via%3Dihub)
 
 Steve Guertin from JPL papers:
-* 
+* [Here is Steve’s paper on bleeddown patterns and stuck bits](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4638613)
+* [Here is Steve’s paper on DRAM](https://dataverse.jpl.nasa.gov/file.xhtml?fileId=54077&version=1.0)
 
 DDR3 HI sat XS is ~1e-13 cm2/bit which puts neutron XS ~1E-20 cm2/bit.
 
