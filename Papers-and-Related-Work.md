@@ -14,6 +14,9 @@ Put links to papers here:
 
 * [Study of proton radiation effect to row hammer fault in DDR4 SDRAMs](https://www.sciencedirect.com/science/article/pii/S0026271417305474?via%3Dihub)
 
+Steve Guertin from JPL papers:
+* 
+
 DDR3 HI sat XS is ~1e-13 cm2/bit which puts neutron XS ~1E-20 cm2/bit.
 
 
