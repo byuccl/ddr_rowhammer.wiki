@@ -12,7 +12,7 @@ Put links to papers here:
 
 * [Study of proton radiation effect to row hammer fault in DDR4 SDRAMs](https://www.sciencedirect.com/science/article/pii/S0026271417305474?via%3Dihub)
 
-Steve Guertin from JPL papers:
+Steve Guertin (from JPL) papers:
 * [Here is Steve’s paper on bleeddown patterns and stuck bits](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4638613)
 * [Here is Steve’s paper on DRAM](https://dataverse.jpl.nasa.gov/file.xhtml?fileId=54077&version=1.0)
 * [StuckBitMethodology_Summary_V4.pdf](https://github.com/byuccl/ddr_rowhammer/files/12233176/StuckBitMethodology_Summary_V4.pdf)
