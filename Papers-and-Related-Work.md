@@ -1,6 +1,5 @@
 Put links to papers here:
 
-
 * [BLACKSMITH: Scalable Row Hammering in the Frequency Domain](https://comsec.ethz.ch/wp-content/files/blacksmith_sp22.pdf)
 * [TWiCe: Preventing Row-hammering by Exploiting Time Window Counters](https://bpb-us-w2.wpmucdn.com/sites.coecis.cornell.edu/dist/7/89/files/2019/06/isca19-334.pdf)
 * [RowHammer: A Retrospective](https://people.inf.ethz.ch/omutlu/pub/RowHammer-Retrospective_ieee_tcad19-official.pdf)
@@ -9,7 +8,6 @@ Put links to papers here:
 * [Hydra: Enabling Low-Overhead Mitigation of Row-Hammer at Ultra-Low Thresholds via Hybrid Tracking](https://memlab.ece.gatech.edu/papers/ISCA_2022_1.pdf)
 * [Revisiting RowHammer: An Experimental Analysis of Modern DRAM Devices and Mitigation Techniques](https://loisorosa.github.io/files/pdf/revisiting_rowhammer.pdf)
 * [Flipping Bits in Memory Without Accessing Them: An Experimental Study of DRAM Disturbance Errors](https://research.ece.cmu.edu/safari/pubs/kim-isca14.pdf)
-
 * [Study of proton radiation effect to row hammer fault in DDR4 SDRAMs](https://www.sciencedirect.com/science/article/pii/S0026271417305474?via%3Dihub)
 
 Steve Guertin (from JPL) papers:
