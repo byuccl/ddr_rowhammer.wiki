@@ -19,6 +19,9 @@ Steve Guertin (from JPL) papers:
 DDR3 HI sat XS is ~1e-13 cm2/bit which puts neutron XS ~1E-20 cm2/bit.
 
 
+[High-Performance DRAM System Design Constraints and Considerations - MS Thesis](https://api.drum.lib.umd.edu/server/api/core/bitstreams/5ec3f878-7a0d-4df8-a98f-1600b5c35e2b/content)
+
+
 ### Talks
 * [The Story of Rowhammer - Secure Hardware, Architectures, and Operating Systems Keynote - Onur Mutlu](https://www.youtube.com/watch?v=sgd7PHQQ1AI)
 
