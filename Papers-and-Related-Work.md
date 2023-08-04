@@ -8,6 +8,8 @@ Put links to papers here:
 * [Revisiting RowHammer: An Experimental Analysis of Modern DRAM Devices and Mitigation Techniques](https://loisorosa.github.io/files/pdf/revisiting_rowhammer.pdf)
 * [Flipping Bits in Memory Without Accessing Them: An Experimental Study of DRAM Disturbance Errors](https://research.ece.cmu.edu/safari/pubs/kim-isca14.pdf)
 * [Study of proton radiation effect to row hammer fault in DDR4 SDRAMs](https://www.sciencedirect.com/science/article/pii/S0026271417305474?via%3Dihub)
+* [Study of TID effects on one row hammering using gamma in DDR4 SDRAMs](https://ieeexplore.ieee.org/document/8353690/authors#authors)
+* [Neutron-induced effects on a self-refresh DRAM](https://www.sciencedirect.com/science/article/pii/S0026271421003723#bb0090)
 
 Steve Guertin (from JPL) papers:
 * [Here is Steve’s paper on bleeddown patterns and stuck bits](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4638613)
