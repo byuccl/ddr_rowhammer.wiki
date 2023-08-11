@@ -7,7 +7,7 @@ The following steps are instructions on how to setup the rowhammer-tester:
 If you have Ubuntu 22.04 LTS, run the following command after running the first one: 
 	```apt install libtool libusb-1.0-0-dev pkg-config```
 
-2. Clone the rowhammer-tester directory from https://github.com/antmicro/rowhammer-tester 
+2. Clone the rowhammer-tester directory ``` git clone --recursive https://github.com/antmicro/rowhammer-tester.git ``` 
 
 3. After cloning the directory, run the command ```make deps ``` in the rowhammer-tester directory
 
