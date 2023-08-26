@@ -11,7 +11,7 @@ Put links to papers here:
 * [Study of TID effects on one row hammering using gamma in DDR4 SDRAMs](https://ieeexplore.ieee.org/document/8353690/authors#authors)
 * [Neutron-induced effects on a self-refresh DRAM](https://www.sciencedirect.com/science/article/pii/S0026271421003723#bb0090)
 * [High-Energy Versus Thermal Neutron Contribution to Processor and Memory Error Rates](https://ieeexplore.ieee.org/abstract/document/8975983)
-
+*[Retention-Aware DRAM Auto-Refresh Scheme for Energy and Performance Efficiency](https://www.mdpi.com/2072-666X/10/9/590)
 
 Steve Guertin (from JPL) papers:
 * [Here is Steve’s paper on bleeddown patterns and stuck bits](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4638613)
