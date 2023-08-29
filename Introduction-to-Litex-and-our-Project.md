@@ -1,0 +1,47 @@
+The wiki page to introduce any new incoming person to our project.
+
+## Migen
+
+Migen is a python-based tool meant to improve the Verilog and FHDL design process. The main page for it can be found here:
+
+https://m-labs.hk/gateware/migen/
+
+This page contains a link to Migen's [user guide](https://m-labs.hk/migen/manual/). The user guide contains descriptions of some of the language properties and specifics, and somewhat of an api reference for all of them. Under that are links to tutorials that cover somewhat more than the user guide does. The [tutorial by cr1901](https://www.wdj-consulting.com/blog/migen-port/) has been the most helpful, and the [tutorial](https://m-labs.hk/docs/migen-tutorial.pdf) labelled 'outdated' also has been useful in showing more of the migen designing. Furthermore, the [Migen repository](https://github.com/m-labs/migen) contains example python scripts in the /examples/basic and /examples/sim directories that both generate verilog from migen code and show how it is to be simulated.
+
+Just a note, the people behind the Migen project have moved on to the nMigen and Amaranth hdl projects, and nowadays Migen is no longer under development.
+
+## LiteX
+
+LiteX is an open-source SoC and hardware-creating tool mostly written with Migen. It is a series of repositories that, when combined together, can create an entire SoC design from scratch. The installation instructions for LiteX can be found [on this wiki page](https://github.com/enjoy-digital/litex/wiki/Installation) or on the [README in the LiteX Repository.](https://github.com/enjoy-digital/litex) 
+
+It is nice to keep all the python-package installations in a python virtual environment. Just create one (```$ python3 -m venv ./venv```) and source it before running the installation instructions.
+
+One of the most helpful guides to understand Migen and LiteX [is on this wiki page, called LiteX-for-Hardware-Engineers.](https://github.com/enjoy-digital/litex/wiki/LiteX-for-Hardware-Engineers) It walks through important principles of Migen and creating an SoC with LiteX. Some parts of this guide are unfinished, however what is finished is very useful.
+
+In LiteX, you will find that many wiki pages have been created and left as TODO's. One completed wiki page amongst these unfinished pages that is **especially important** to read [is here, called Use-LiteScope-To-Debug-A-SoC.](https://github.com/enjoy-digital/litex/wiki/Use-LiteScope-To-Debug-A-SoC). This wiki page is about how to run the provided ILA and simulator when debugging signals. You will Need this if you desire any hope of debugging the signals in your projects. You can find out how to add an extra bridge to your project from [this other completed wiki page, called Use-Host-Bridge-to-control-debug-a-SoC](https://github.com/enjoy-digital/litex/wiki/Use-Host-Bridge-to-control-debug-a-SoC). And yes, it is possible to create two bridges via a single USB device, although not mentioned in this wiki page. Deep in the logs of the IRC chat, on [May 19, 2021](https://libera.irclog.whitequark.org/litex/2022-05-19#32273414), Florent once gave the following instruction:
+1. Build the bitstream with the additional argument ```--uart-name=crossover+uartbone```
+2. Start the litex server with the command ```litex_server --uart --uart-port=/dev/ttyUSBX```
+3. In a new terminal, open the bios (or app you are using) with the command ```litex_term crossover```
+We did talk a bit about using the ```litex_term``` command in the wiki pages below for setting up our BIST. One more useful not-so-easy-to-find README, in which there is a LiteX-provided example app that you can load in place of the default bios, [is here, called  Bare Metal Demo App.](https://github.com/enjoy-digital/litex/tree/master/litex/soc/software/demo)
+
+## FPGA_101
+
+This is a very-useful [user-guided tutorial, called FPGA_101](https://github.com/litex-hub/fpga_101), which walks through creating projects for the nexys4ddr board. It is split into four labs. The first two labs walk through creating a design with Migen, with problems and provided solutions. The third and fourth labs walk through two different ways to create an SoC with LiteX. 
+
+## Litex-boards
+
+This is a repository cloned when installing LiteX. All the boards supported by LiteX have an executable python script in this repository. After sourcing Vivado, go to the litex-boards/litex_boards/targets directory and run any of the scripts with the --build argument to generate a bitstream in the created 'build/<board_name>/hardware' directory. Likewise, use the --load argument to load the bitstream to the board with openocd.
+
+## IRC 
+
+[Here is a very helpful link to the logs of the IRC chat.](https://libera.irclog.whitequark.org/litex) Likewise, [here is a link to the live instructions on the web interface.](https://web.libera.chat) They are with the channel '#litex'. The popular IRC client program seems to be irssi which can be installed via apt: ```$ sudo apt update; sudo apt install irssi```
+
+## BIST setup
+
+We have two branches of the ddr_rowhammer repository active for our radiation experiment in 2023: beam-test-changed-bist, and refresh_change. To set up our BIST, follow the instructions in our [setup wiki.](https://github.com/byuccl/ddr_rowhammer/wiki/Instructions-to-setup-our-BIST-designs) The 'beam-test-changed-bist' branch contains the original BIST we used for the radiation experiment. The 'refresh_change' branch is the same, but we've added commands to change the refresh rate (in clock ck). 
+
+## Other info
+
+In the past, we were figuring out how to add ecc functionality to the LiteDRAM controller with the VexRiscv_smp processor, and using the program Linux-on-Litex to run it. The wiki page to set this entire project up [is here](https://github.com/byuccl/ddr_rowhammer/wiki/Instructions-to-setup-our-ECC-designs), and everything for that is on the 'ecc-build' branch of the ddr_rowhammer repository. The wiki page to create the TMR of the design [is here.](https://github.com/byuccl/ddr_rowhammer/wiki/Making-TMR) Th was made to help with Andy Wilson's and Ethan Campbell's experiment with improving FPGA performance. 
+
+Also, the BIST we used for the radiation experiment in December 2022 was created with the submodules in the 'beam-test' branch of the ddr_rowhammer repository, and the scripts used to run that experiment are in the beam-test/test_scripts directory of the 'mjw_scripts' branch. The wiki page to set up and run this program on the board [is here.](https://github.com/byuccl/ddr_rowhammer/wiki/Creating-AntMicro-DDR-RowHammer-Project)
