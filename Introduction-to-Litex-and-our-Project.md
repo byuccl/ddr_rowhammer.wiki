@@ -19,9 +19,11 @@ It is nice to keep all the python-package installations in a python virtual envi
 One of the most helpful guides to understand Migen and LiteX [is on this wiki page, called LiteX-for-Hardware-Engineers.](https://github.com/enjoy-digital/litex/wiki/LiteX-for-Hardware-Engineers) It walks through important principles of Migen and creating an SoC with LiteX. Some parts of this guide are unfinished, however what is finished is very useful.
 
 In LiteX, you will find that many wiki pages have been created and left as TODO's. One completed wiki page amongst these unfinished pages that is **especially important** to read [is here, called Use-LiteScope-To-Debug-A-SoC.](https://github.com/enjoy-digital/litex/wiki/Use-LiteScope-To-Debug-A-SoC). This wiki page is about how to run the provided ILA and simulator when debugging signals. You will Need this if you desire any hope of debugging the signals in your projects. You can find out how to add an extra bridge to your project from [this other completed wiki page, called Use-Host-Bridge-to-control-debug-a-SoC](https://github.com/enjoy-digital/litex/wiki/Use-Host-Bridge-to-control-debug-a-SoC). And yes, it is possible to create two bridges via a single USB device, although not mentioned in this wiki page. Deep in the logs of the IRC chat, on [May 19, 2021](https://libera.irclog.whitequark.org/litex/2022-05-19#32273414), Florent once gave the following instruction:
+
 1. Build the bitstream with the additional argument ```--uart-name=crossover+uartbone```
 2. Start the litex server with the command ```litex_server --uart --uart-port=/dev/ttyUSBX```
 3. In a new terminal, open the bios (or app you are using) with the command ```litex_term crossover```
+
 We did talk a bit about using the ```litex_term``` command in the wiki pages below for setting up our BIST. One more useful not-so-easy-to-find README, in which there is a LiteX-provided example app that you can load in place of the default bios, [is here, called  Bare Metal Demo App.](https://github.com/enjoy-digital/litex/tree/master/litex/soc/software/demo)
 
 ## FPGA_101
