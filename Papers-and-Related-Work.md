@@ -13,6 +13,10 @@ Put links to papers here:
 * [High-Energy Versus Thermal Neutron Contribution to Processor and Memory Error Rates](https://ieeexplore.ieee.org/abstract/document/8975983)
 *[Retention-Aware DRAM Auto-Refresh Scheme for Energy and Performance Efficiency](https://www.mdpi.com/2072-666X/10/9/590)
 * [RAIDR: Retention-Aware Intelligent DRAM Refresh](https://users.ece.cmu.edu/~omutlu/pub/raidr-dram-refresh_isca12.pdf)
+* [A Case for Refresh Pausing in DRAM Memory Systems](https://memlab.ece.gatech.edu/papers/HPCA_2013_1.pdf)
+* [Reducing DRAM refresh power consumption by runtime profiling of retention time and dual-row activation](https://www.sciencedirect.com/science/article/pii/S0141933119302686)
+* [Content Aware Refresh: Exploiting the Asymmetry of DRAM Retention Errors to Reduce the Refresh Frequency of Less Vulnerable Data](https://users.cs.utah.edu/~bojnordi/data/tc18car.pdf)
+
 
 Steve Guertin (from JPL) papers:
 * [Here is Steve’s paper on bleeddown patterns and stuck bits](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4638613)
