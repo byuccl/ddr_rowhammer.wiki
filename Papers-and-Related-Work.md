@@ -16,6 +16,7 @@ Put links to papers here:
 * [A Case for Refresh Pausing in DRAM Memory Systems](https://memlab.ece.gatech.edu/papers/HPCA_2013_1.pdf)
 * [Reducing DRAM refresh power consumption by runtime profiling of retention time and dual-row activation](https://www.sciencedirect.com/science/article/pii/S0141933119302686)
 * [Content Aware Refresh: Exploiting the Asymmetry of DRAM Retention Errors to Reduce the Refresh Frequency of Less Vulnerable Data](https://users.cs.utah.edu/~bojnordi/data/tc18car.pdf)
+* [Neutron Radiation Testing of a TMR VexRiscv Soft Processor on SRAM-Based FPGAs](https://ieeexplore.ieee.org/abstract/document/9386126)
 
 
 Steve Guertin (from JPL) papers:
