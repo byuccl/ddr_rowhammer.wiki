@@ -12,7 +12,7 @@ Just a note, the people behind the Migen project have moved on to the nMigen and
 
 ## LiteX
 
-LiteX is an open-source SoC and hardware-creating tool mostly written with Migen. It is a series of repositories that, when combined together, can create an entire SoC design from scratch. The installation instructions for LiteX can be found [on this wiki page](https://github.com/enjoy-digital/litex/wiki/Installation) or on the [README in the LiteX Repository.](https://github.com/enjoy-digital/litex) 
+LiteX is an open-source SoC and hardware-creating tool mostly written with Migen. It is a series of repositories that, when combined together, can create an entire SoC design from scratch. The Migen repository is included with these. The installation instructions for LiteX can be found [on this wiki page](https://github.com/enjoy-digital/litex/wiki/Installation) or on the [README in the LiteX Repository.](https://github.com/enjoy-digital/litex) 
 
 It is nice to keep all the python-package installations in a python virtual environment. Just create one (```$ python3 -m venv ./venv```) and source it before running the installation instructions.
 
