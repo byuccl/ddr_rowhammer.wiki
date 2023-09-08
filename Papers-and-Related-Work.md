@@ -18,6 +18,9 @@ Put links to papers here:
 * [Content Aware Refresh: Exploiting the Asymmetry of DRAM Retention Errors to Reduce the Refresh Frequency of Less Vulnerable Data](https://users.cs.utah.edu/~bojnordi/data/tc18car.pdf)
 * [Neutron Radiation Testing of a TMR VexRiscv Soft Processor on SRAM-Based FPGAs](https://ieeexplore.ieee.org/abstract/document/9386126)
 * [DRAM Refresh Mechanisms, Penalties, and Trade-Offs](https://ieeexplore.ieee.org/document/7070756)
+* [RAMBleed: Reading Bits in Memory Without Accessing Them](https://rambleed.com/docs/20190603-rambleed-web.pdf)
+* [Throwhammer: Rowhammer Attacks over the Network and Defenses](https://download.vusec.net/papers/throwhammer_atc18.pdf)
+* [TeleHammer: A Formal Model of Implicit Rowhammer](https://arxiv.org/pdf/1912.03076.pdf)
 
 Steve Guertin (from JPL) papers:
 * [Here is Steve’s paper on bleeddown patterns and stuck bits](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4638613)
