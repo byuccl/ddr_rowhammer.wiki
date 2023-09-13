@@ -1,5 +1,5 @@
 ### Linux on Litex
-To this repository, all we added was a section to the make.py in the main directory:
+To this repository, all we added was a section to the [make.py](https://github.com/tr-rocks/linux-on-litex-vexriscv/blob/80318f0a16c38ad1fac89b84655f21877efee304/make.py) in the main directory:
 
 ```
 +# Antmicro DatacenterDDR4 -----------------------------------------------------------------------------------
@@ -62,6 +62,8 @@ and on lines 1609-1629, a new port was created and connected to the controller v
             port.data_width = 2**int(log2(port.data_width)) # Round to nearest power of 2.
 ```
 Below this section of code, at line 1636, is where the wishbone cache is connected to this created port. 
+
+The ECC module included CSR registers holding an SEC error count and a DED error count, and a register to reset both of them. These weren't included in the first ecc build because of an error I could not find documentation for: there are two ways to add a submodule to the code, this way: ```self.submodules += newmodule``` and this way: ```self.submodules.newmodule_name = newmodule``` and for whatever reason, the CSR registers were not included with the first way mentioned, which is the first way I tried.
 
 Another necessary change in LiteX was in the C program initializing the DRAM, in [litex>litex>soc>software>liblitedram>accessors.c](https://github.com/byuccl/litex/blob/ecc-build/litex/soc/software/liblitedram/accessors.c) on line 126, to comment out the argument "defined(SDRAM_PHY_WRITE_LEVELING_CAPABLE)" (and the file next to it, [accessors.h](https://github.com/byuccl/litex/blob/ecc-build/litex/soc/software/liblitedram/accessors.h), on line 62): 
 ```
