@@ -63,7 +63,7 @@ and on lines 1609-1629, a new port was created and connected to the controller v
 ```
 Below this section of code, at line 1636, is where the wishbone cache is connected to this created port. 
 
-The ECC module included CSR registers holding an SEC error count and a DED error count, and a register to reset both of them. These weren't included in the first ecc build because of an error I could not find documentation for: there are two ways to add a submodule to the code, this way: ```self.submodules += newmodule``` and this way: ```self.submodules.newmodule_name = newmodule``` and for whatever reason, the CSR registers were not included with the first way mentioned, which is the first way I tried.
+The ECC module included CSR registers holding an SEC error count and a DED error count, and a register to reset both of them. These weren't included in the first ecc build because of an error I made: there are two ways to add a submodule to the code, this way: ```self.submodules += newmodule``` and this way: ```self.submodules.newmodule_name = newmodule``` and because I tried the first way initially, the CSR registers were not included with the design.
 
 Another necessary change in LiteX was in the C program initializing the DRAM, in [litex>litex>soc>software>liblitedram>accessors.c](https://github.com/byuccl/litex/blob/ecc-build/litex/soc/software/liblitedram/accessors.c) on line 126, to comment out the argument "defined(SDRAM_PHY_WRITE_LEVELING_CAPABLE)" (and the file next to it, [accessors.h](https://github.com/byuccl/litex/blob/ecc-build/litex/soc/software/liblitedram/accessors.h), on line 62): 
 ```
