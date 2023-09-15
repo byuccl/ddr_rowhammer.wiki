@@ -22,6 +22,8 @@ Put links to papers here:
 * [RAMBleed: Reading Bits in Memory Without Accessing Them](https://rambleed.com/docs/20190603-rambleed-web.pdf)
 * [Throwhammer: Rowhammer Attacks over the Network and Defenses](https://download.vusec.net/papers/throwhammer_atc18.pdf)
 * [TeleHammer: A Formal Model of Implicit Rowhammer](https://arxiv.org/pdf/1912.03076.pdf)
+* [PROTRR: Principled yet Optimal In-DRAM Target Row Refresh](https://comsec.ethz.ch/wp-content/files/protrr_sp22.pdf)
+* [TRRScope: Understanding Target Row Refresh Mechanism for Modern DDR Protection](https://par.nsf.gov/servlets/purl/10351034)
 
 Steve Guertin (from JPL) papers:
 * [Here is Steve’s paper on bleeddown patterns and stuck bits](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4638613)
