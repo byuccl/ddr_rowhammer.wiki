@@ -1,0 +1,31 @@
+## Nexys4ddr board
+
+| Wait Time (sec) | Refresh Rate | Errors Writing Ones (Non-Irradiated board) | Errors Writing Zeros (Non-Irradiated board) | Errors Writing Ones (Irradiated board) | Errors Writing Zeros (Irradiated board) |
+| ---- | ------------ | ------------------- | ------------------- | ------------------- | ------------------- |
+| 300  | 586          | 0                   | 0                   | 17                  | 13                  |
+| 300  | 1172         | 0                   | 0                   | 59                  | 50                  |
+| 300  | 2344         | 0                   | 0                   | 172                 | 172                 |
+| 300  | 4688         | 0                   | 0                   | 502                 | 504                 |
+| 300  | 9376         | 0                   | 0                   | 1309                | 1325                |
+| 300  | 18752        | 2                   | 1                   | 3546                | 3559                |
+| 300  | 37504        | 44                  | 45                  | 9531                | 9577                |
+| 300  | 75008        | 747                 | 838                 | 23825               | 23988               |
+| 1200 | 150016       | 7426                | 7327                | 62945               | 63404               |
+| 1200 | 300032       | 74528               | 75278               | 224100              | 223160              |
+| 1200 | 600064       | 594803              | 587177              | 1097568             | 1101137             |
+| 1200 | 1200128      | 2736866             | 2747114             | 3849138             | 3861604             |
+
+### Refresh rates 586-75008 Non-Irradiated board
+
+![Figure_1](https://github.com/byuccl/ddr_rowhammer/assets/83432874/4678b901-42cc-43a4-a328-dc288951955a)
+![Figure_2](https://github.com/byuccl/ddr_rowhammer/assets/83432874/08b8963c-7379-4f3a-a777-a58be38007ce)
+
+### Refresh rates 586-75008 Irradiated board
+
+![Figure_1](https://github.com/byuccl/ddr_rowhammer/assets/83432874/768316c8-28c1-4193-a248-414e1824617f)
+![Figure_2](https://github.com/byuccl/ddr_rowhammer/assets/83432874/8d0b482d-3d88-4119-bce6-bb6672387012)
+
+### Refresh rates 150016-1200128 Irradiated board (Errors x1,000,000)
+
+![Figure_1](https://github.com/byuccl/ddr_rowhammer/assets/83432874/fdc0be16-39f9-43bd-bbc9-d48e9ff4414c)
+![Figure_2](https://github.com/byuccl/ddr_rowhammer/assets/83432874/0b13ffa3-39d5-49e3-8b57-3e883b85db55)
