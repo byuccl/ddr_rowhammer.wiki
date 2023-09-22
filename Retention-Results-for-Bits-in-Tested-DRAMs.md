@@ -24,13 +24,19 @@
 
 * There are regions of addresses in the DRAM that are notably resistant to losing zeros and ones and regions which were not (one bit flip every 4096 addresses vs a few bit flips every other address). To test for these regions, the DRAM was written entirely with ones with a refresh rate of 512 ms. After two hours of waiting, the refresh rate was reset to 7.8us and a read command was sent, and all the errors seen by the BIST were printed out. The following are the general regions of addresses non-resistant to losing bits (a few bit flips every other address). 
 
-| Regions of Addresses Non-Resistant to Losing Ones | Regions of Addresses Resistant to Losing Ones      |
+### Irradiated Board
+| Regions of Addresses Non-Resistant to Losing Ones | Regions of Addresses Non-Resistant to Losing Zeros |
 | ------------------------------------------------- | -------------------------------------------------- |
-| 0x158000 - 0x2a7fff                               | 0x000000 - 0x157fff                                     |
-| 0x400000 - 0x557fff                               | 0x2a8000 - 0x3fffff                                |
-| 0x958000 - 0xaa7fff                               | 0x558000 - 0x957fff                                |
-| 0xc00000 - 0xd57fff                               | 0xaa8000 - 0xbfffff                                |
-| 0xea8000 - 0xffffff                               | 0xd58000 - 0xea7fff                                |
+| 0x158000 - 0x2a7fff                               | 0x000000 - 0x157fff                                |
+| 0x400000 - 0x557fff                               | 0x2a804b - 0x3fff64                                |
+| 0x6a8000 - 0x7cb1c3                               | 0x558087 - 0x6a7f69                                |
+| 0x7cb389 - 0x7fffff                               | 0x7cb200 - 0x7cb2ff                                |
+| 0x958000 - 0xaa7fb5                               | 0x800000 - 0x957fb2                                |
+| 0xc000ab - 0xd57f91                               | 0xaa8071 - 0xbfffff                                |
+| 0xea80f1 - 0xea8177                               | 0xd58000 - 0xea7f33                                |
+| 0xea82b9 - 0xf18fff                               | 0xf19000 - 0xf1907e                                |
+| 0xf19100 - 0xffffff                               |                                                    |
+
 
 ### Refresh Rates 7.813 us - 1.000 ms (586-75008 ck) Non-Irradiated Board
 
@@ -51,3 +57,8 @@
 
 ![Figure_1](https://github.com/byuccl/ddr_rowhammer/assets/83432874/fdc0be16-39f9-43bd-bbc9-d48e9ff4414c)
 ![Figure_2](https://github.com/byuccl/ddr_rowhammer/assets/83432874/0b13ffa3-39d5-49e3-8b57-3e883b85db55)
+
+### Refresh Rates 32.003 - 256.027 ms ms (2400256-19202048 ck) Irradiated Board (Errors x1,000,000)
+
+![Figure_1](https://github.com/byuccl/ddr_rowhammer/assets/83432874/0145a91d-3c1e-4757-a024-be677ff39669)
+![Figure_2](https://github.com/byuccl/ddr_rowhammer/assets/83432874/fec4ba5b-bd3b-4463-99ab-6150e4f895a4)
