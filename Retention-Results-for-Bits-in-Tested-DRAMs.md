@@ -16,10 +16,21 @@
 | 1200 | 4.000 ms   | 300032         | 65591               | 66005               | 224100              | 223160              |
 | 1200 | 8.001 ms   | 600064         | 522286              | 511761              | 1097568             | 1101137             |
 | 1200 | 16.002 ms  | 1200128        | 2736866             | 2747114             | 3849138             | 3861604             |
-| 1200 | 32.004 ms  | 2400256        | 6621875             | 6611223             | 7315331             | 7261782             |
-| 7200 | 64.008 ms  | 4800512        | 8263489             | 8265324             | 8291379             | 8288316             |
-| 7200 | 128.016 ms | 9601024        | 8386064             | 8385713             | 8385537             | 8386542             |
-| 7200 | 256.032 ms | 19202048       | 8389465             | 8388789             | 8389173             | 8389983             |
+| 1200 | 32.003 ms  | 2400256        | 6621875             | 6611223             | 7315331             | 7261782             |
+| 7200 | 64.006 ms  | 4800512        | 8263489             | 8265324             | 8291379             | 8288316             |
+| 7200 | 128.013 ms | 9601024        | 8386064             | 8385713             | 8385537             | 8386542             |
+| 7200 | 256.027 ms | 19202048       | 8389465             | 8388789             | 8389173             | 8389983             |
+| 7200 | 512.055 ms | 38404096       | 8390525             | 8389607             | 8391128             | 8391444             | 
+
+* There are regions of addresses in the DRAM that are notably resistant to losing zeros and ones and regions which were not (one bit flip every 4096 addresses vs a few bit flips every other address). To test for these regions, the DRAM was written entirely with ones with a refresh rate of 512 ms. After two hours of waiting, the refresh rate was reset to 7.8us and a read command was sent, and all the errors seen by the BIST were printed out. The following are the general regions of addresses non-resistant to losing bits (a few bit flips every other address). 
+
+| Regions of Addresses Non-Resistant to Losing Ones | Regions of Addresses Resistant to Losing Ones      |
+| ------------------------------------------------- | -------------------------------------------------- |
+| 0x158000 - 0x2a7fff                               | 0x000000 - 0x157fff                                     |
+| 0x400000 - 0x557fff                               | 0x2a8000 - 0x3fffff                                |
+| 0x958000 - 0xaa7fff                               | 0x558000 - 0x957fff                                |
+| 0xc00000 - 0xd57fff                               | 0xaa8000 - 0xbfffff                                |
+| 0xea8000 - 0xffffff                               | 0xd58000 - 0xea7fff                                |
 
 ### Refresh Rates 7.813 us - 1.000 ms (586-75008 ck) Non-Irradiated Board
 
