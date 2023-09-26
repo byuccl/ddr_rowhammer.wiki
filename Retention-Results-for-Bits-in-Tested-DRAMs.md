@@ -80,3 +80,14 @@
 
 ![Figure_1](https://github.com/byuccl/ddr_rowhammer/assets/83432874/0145a91d-3c1e-4757-a024-be677ff39669)
 ![Figure_2](https://github.com/byuccl/ddr_rowhammer/assets/83432874/fec4ba5b-bd3b-4463-99ab-6150e4f895a4)
+
+
+## Nexys Video board
+
+* Clock Rate: 100 MHz
+
+| Wait Time (sec) | Refresh Rate | Refresh Rate (ck) | Errors Writing Ones (Non-Irradiated board) | Errors Writing Zeros (Non-Irradiated board) | Errors Writing Ones (Irradiated board) | Errors Writing Zeros (Irradiated board) |
+| ---- | ---------- | -------------- | ------------------- | ------------------- | ------------------- | ------------------- |
+| 300  | 7.82 us    | 782            | 113                 | 104                 | 5                   | 0                   |
+| 300  | 7.82 us    | 782            | 113                 | 104                 | 5                   | 0                   |
+
