@@ -21,6 +21,13 @@
 | 7200 | 128.013 ms | 9601024        | 8386064             | 8385713             | 8385537             | 8386542             |
 | 7200 | 256.027 ms | 19202048       | 8389465             | 8388789             | 8389173             | 8389983             |
 | 7200 | 512.055 ms | 38404096       | 8390525             | 8389607             | 8391128             | 8391444             | 
+| 7200 | 1.024 s    | 76808192       | 8391776             | 8390583             |
+| 7200 | 2.048 s    | 153616384      | 8392615             | 8390535             |
+| 7200 | 4.096 s    | 307232768      | 8393141             | 8390746             |
+| 7200 | 8.193 s    | 614465536      | 8393301             | 8390789             |
+| 7200 | 8.193 s    | 614465536      | 8393301             | 8390789             |
+| 7200 | 8.193 s    | 614465536      | 8393301             | 8390789             |
+| 7200 | 8.193 s    | 614465536      | 8393301             | 8390789             |
 
 * There are regions of addresses in the DRAM that are notably resistant to losing zeros and ones and regions which were not (one bit flip every 4096 addresses vs a few bit flips every other address). To test for these regions, the DRAM was written entirely with ones with a refresh rate of 512 ms. After two hours of waiting, the refresh rate was reset to 7.8us and a read command was sent, and all the errors seen by the BIST were printed out. The following are the general regions of addresses non-resistant to losing bits (a few bit flips every other address). 
 
