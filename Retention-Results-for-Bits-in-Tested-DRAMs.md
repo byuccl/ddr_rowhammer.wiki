@@ -58,6 +58,11 @@
 ![Figure_1](https://github.com/byuccl/ddr_rowhammer/assets/83432874/fdc0be16-39f9-43bd-bbc9-d48e9ff4414c)
 ![Figure_2](https://github.com/byuccl/ddr_rowhammer/assets/83432874/0b13ffa3-39d5-49e3-8b57-3e883b85db55)
 
+### Refresh Rates 32.003 - 256.027 ms ms (4800512-19202048 ck) Non-irradiated Board (Errors x1,000,000)
+
+![Figure_1](https://github.com/byuccl/ddr_rowhammer/assets/83432874/01ac6a37-9436-445f-86ce-e91141aaa650)
+![Figure_2](https://github.com/byuccl/ddr_rowhammer/assets/83432874/a898dfec-0e33-40b5-8c5d-615003fa2571)
+
 ### Refresh Rates 32.003 - 256.027 ms ms (2400256-19202048 ck) Irradiated Board (Errors x1,000,000)
 
 ![Figure_1](https://github.com/byuccl/ddr_rowhammer/assets/83432874/0145a91d-3c1e-4757-a024-be677ff39669)
