@@ -25,13 +25,15 @@
 | 7200 | 2.048 s    | 153616384      | 8392615             | 8390535             |
 | 7200 | 4.096 s    | 307232768      | 8393141             | 8390746             |
 | 7200 | 8.193 s    | 614465536      | 8393301             | 8390789             |
-| 3600 | 16.386 s   | 1228931072     | 8393301             | 8390789             |
-| 3600 | 32.771 s   | 2457862144     | 8393301             | 8390789             |
-| 3600 | 65.543 s   | 4915724288     | 8393301             | 8390789             |
-| 3600 | 131.086 s  | 9831448576     | 8393301             | 8390789             |
-| 3600 | 131.086 s  | 9831448576     | 8393301             | 8390789             |
-| 3600 | 131.086 s  | 9831448576     | 8393301             | 8390789             |
-| 3600 | 131.086 s  | 9831448576     | 8393301             | 8390789             |
+| 3600 | 16.386 s   | 1228931072     | 8390652             | 8389352             |
+| 3600 | 32.771 s   | 2457862144     | 8390607             | 8389358             |
+| 3600 | 65.543 s   | 4915724288     | 8390640             | 8389345             |
+| 3600 | 131.086 s  | 9831448576     | 8390638             | 8389348             |
+| 3600 | 262.172 s  | 19662897152    | 8390632             | 8389357             |
+| 3600 | 524.344 s  | 39325794304    | 8390670             | 8389401             |
+| 3600 | 17.478 min | 78651588608    | 8390707             | 8389382             |
+| 3600 | 34.956 min | 157303177216   | 8390640             | 8389366             |
+
 
 * There are regions of addresses in the DRAM that are notably resistant to losing zeros and ones and regions which were not (one bit flip every 4096 addresses vs a few bit flips every other address). To test for these regions, the DRAM was written entirely with ones with a refresh rate of 512 ms. After two hours of waiting, the refresh rate was reset to 7.8us and a read command was sent, and all the errors seen by the BIST were printed out. The following are the general regions of addresses non-resistant to losing bits (a few bit flips every other address). 
 
