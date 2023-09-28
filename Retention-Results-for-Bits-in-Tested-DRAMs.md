@@ -48,7 +48,10 @@
 | 0xc000ab - 0xd57f91                               | 0xaa8071 - 0xbfffff                                |
 | 0xea80f1 - 0xea8177                               | 0xd58000 - 0xea7f33                                |
 | 0xea82b9 - 0xf18fff                               | 0xf19000 - 0xf1907e                                |
-| 0xf19100 - 0xffffff                               |                                                    |
+| 0xf19100 - 0xffffff                               |   
+
+![image](https://github.com/byuccl/ddr_rowhammer/assets/83432874/770bbf5f-4ef7-40c9-a0bf-954cc42ad0c9)
+                                                 |
 
 
 ### Refresh Rates 7.813 us - 1.000 ms (586-75008 ck) Non-Irradiated Board
