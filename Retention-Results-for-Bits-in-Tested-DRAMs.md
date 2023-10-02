@@ -113,6 +113,11 @@
 
 | Wait Time (sec) | Refresh Rate | Refresh Rate (ck) | Errors Writing Ones (Non-Irradiated board) | Errors Writing Zeros (Non-Irradiated board) | Errors Writing Ones (Irradiated board) | Errors Writing Zeros (Irradiated board) |
 | ---- | ---------- | -------------- | ------------------- | ------------------- | ------------------- | ------------------- |
+| 10   | 250.24 us  | 782            | 0                   | 0                   |                     |                     |
+| 10   | 250.24 us  | 1564           | 0                   | 0                   |                     |                     |
+| 10   | 250.24 us  | 3128           | 0                   | 0                   |                     |                     |
+| 10   | 250.24 us  | 6256           | 0                   | 0                   |                     |                     |
+| 300  | 250.24 us  | 12512          |                     |                     |                     |                     |
 | 300  | 250.24 us  | 25024          |                     |                     | 95330               | 40613               |
 | 300  | 500.48 us  | 50048          |                     |                     | 316372              | 129721              |
 | 300  | 1.00 ms    | 100096         |                     |                     | 961445              | 393673              |
