@@ -109,6 +109,11 @@
 
 ## Antmicro Datacenter DRAM Tester
 
+Command used to characterize DRAM:
+```
+python refresh_plotter.py --tty_port 6 --filename refresh_test_antmicro_non_irradiated_782_1601536 --log_dir refresh_test_antmicro_non_irradiated_mem2_test --beg_refresh_rate 782 --end_refresh_rate 1601536 --error_limit 0
+```
+
 * Clock Rate: 100 MHz
 
 | Wait Time (sec) | Refresh Rate | Refresh Rate (ck) | Errors Writing Ones (Non-Irradiated board) | Errors Writing Zeros (Non-Irradiated board) | Errors Writing Ones (Irradiated board) | Errors Writing Zeros (Irradiated board) |
