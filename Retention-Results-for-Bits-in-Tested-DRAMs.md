@@ -127,4 +127,7 @@
 | 300  | 16.02 ms   | 1601536        | 257454737           | 186911470           | 262641028           | 202393070           |
 | 300  | 32.03 ms   | 3203072        | 268105687           | 245450137           | 268355830           | 254212816           |
 
+### Refresh Rates 125.12 us - 32.03 ms (12512-3203072 ck) Non-Irradiated Board
+![Figure_1](https://github.com/byuccl/ddr_rowhammer/assets/83432874/b4fee2b5-d1b4-49be-b536-86a5c4260570)
+![Figure_2](https://github.com/byuccl/ddr_rowhammer/assets/83432874/47d51c2d-30ff-4823-adad-cb3a0741474a)
 
