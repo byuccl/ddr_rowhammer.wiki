@@ -113,10 +113,10 @@
 
 | Wait Time (sec) | Refresh Rate | Refresh Rate (ck) | Errors Writing Ones (Non-Irradiated board) | Errors Writing Zeros (Non-Irradiated board) | Errors Writing Ones (Irradiated board) | Errors Writing Zeros (Irradiated board) |
 | ---- | ---------- | -------------- | ------------------- | ------------------- | ------------------- | ------------------- |
-| 10   | 7.82 us    | 782            | 0                   | 0                   |                     |                     |
-| 10   | 15.64 us   | 1564           | 0                   | 0                   |                     |                     |
-| 10   | 31.28 us   | 3128           | 0                   | 0                   |                     |                     |
-| 10   | 62.56 us   | 6256           | 0                   | 0                   |                     |                     |
+| 10   | 7.82 us    | 782            | 0                   | 0                   | 85                  | 94                  |
+| 10   | 15.64 us   | 1564           | 0                   | 0                   | 388                 | 272                 |
+| 10   | 31.28 us   | 3128           | 0                   | 0                   | 1920                | 963                 |
+| 10   | 62.56 us   | 6256           | 0                   | 0                   | 7807                | 3528                |
 | 300  | 125.12 us  | 12512          | 0                   | 1                   |                     |                     |
 | 300  | 250.24 us  | 25024          | 63                  | 45                  | 95330               | 40613               |
 | 300  | 500.48 us  | 50048          | 3398                | 1919                | 316372              | 129721              |
@@ -131,3 +131,6 @@
 ![Figure_1](https://github.com/byuccl/ddr_rowhammer/assets/83432874/b4fee2b5-d1b4-49be-b536-86a5c4260570)
 ![Figure_2](https://github.com/byuccl/ddr_rowhammer/assets/83432874/47d51c2d-30ff-4823-adad-cb3a0741474a)
 
+### Refresh Rates 7.82 us - 32.03 ms (782-6256 ck) Irradiated Board
+![Figure_1](https://github.com/byuccl/ddr_rowhammer/assets/83432874/2c738bdd-6d24-4073-bf22-41d87f9331b2)
+![Figure_2](https://github.com/byuccl/ddr_rowhammer/assets/83432874/dbae4bbb-c2d1-4133-9024-39a620ebe46c)
