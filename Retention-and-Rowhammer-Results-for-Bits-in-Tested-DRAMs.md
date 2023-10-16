@@ -152,7 +152,7 @@
  
 ### Irradiated board
 
-* Running this same command resulted in a bunch of consistent retention-bit errors. I listed the number of errors by each accessed row regardless, and listed the consistent bits that flipped next to this chart.
+* Running this same command resulted in a bunch of consistent low-retention-related errors. I listed the number of errors by each accessed row regardless, and listed the consistent bits that flipped next to this chart.
 
 
 
