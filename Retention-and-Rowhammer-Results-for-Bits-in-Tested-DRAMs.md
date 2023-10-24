@@ -249,9 +249,22 @@ The rowhammer effect was tested on bank 0 with pairs of rows between row #0 and 
 The bit number is the number of bit in the column. There are 1024 columns, each referencing 16 bits in a row, thus the column number is from 0 - 15.
 We've tested the nexys4dr board at different refresh rates. The higher the refresh rate the bit error appeared, the less comparable the bit is to the refresh rate.
 
-| Address (BIST) | Address (Rowhammer) | Row | Bank | Column | Bit number (0-61) | Refresh rate appeared (Trefi ranges from 7.8 us to 0.512 sec) |
+Attacked rows 0, 2 in bank 0
+| Address (BIST) | Address (Rowhammer) | Row | Bank | Column | Bit number (1-62) | Refresh rate appeared (Trefi ranges from 7.8 us to 0.512 sec) |
 | -------------- | ------------------- | --- | ---- | ------ | ---------- | --------------------- |
-| 0x000874 | 0x400043a0 | 0 | 4 | 36 | 31 | Not found |
+| 0x0000874 | 0x400043a0 | 1 | 0 | 464 | 32 | Not found |
+| 0x000087d | 0x400043e8 | 1 | 0 | 500 | 3  | Not found |
+| 0x0000880 | 0x40004400 | 1 | 0 | 512 | 45 | 0.032 ms  |
+| 0x000088d | 0x40004468 | 1 | 0 | 564 | 33 | 0.512 sec |
+| 0x00008d6 | 0x400046b0 | 1 | 0 | 856 | 55 | Not found |
+
+
+Attacked rows 1, 3 in bank 0
+| Address (BIST) | Address (Rowhammer) | Row | Bank | Column | Bit number (1-62) | Refresh rate appeared (Trefi ranges from 7.8 us to 0.512 sec) |
+| -------------- | ------------------- | --- | ---- | ------ | ---------- | --------------------- |
+| 0 | 0 | 0 | 0 | 0 | 0 | Not found |
+| 0 | 0 | 0 | 0 | 0 | 0 | Not found |
+| 0 | 0 | 0 | 0 | 0 | 0 | Not found |
 | 0 | 0 | 0 | 0 | 0 | 0 | Not found |
 | 0 | 0 | 0 | 0 | 0 | 0 | Not found |
 | 0 | 0 | 0 | 0 | 0 | 0 | Not found |
