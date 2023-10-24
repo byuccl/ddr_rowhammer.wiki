@@ -250,7 +250,7 @@ The bit number is the number of bit in the column. There are 1024 columns, each 
 We've tested the nexys4dr board at different refresh rates. The higher the refresh rate the bit error appeared, the less comparable the bit is to the refresh rate.
 
 Attacked rows 0, 2 in bank 0
-| Address (BIST) | Address (Rowhammer) | Row | Bank | Column | Bit number (1-62) | Refresh rate appeared (Trefi ranges from 7.8 us to 0.512 sec) |
+| Address (BIST) | Address (Rowhammer) | Row | Bank | Column | Bit number (1-64) | Refresh rate appeared (Trefi ranges from 7.8 us to 0.512 sec) |
 | -------------- | ------------------- | --- | ---- | ------ | ---------- | --------------------- |
 | 0x0000874 | 0x400043a0 | 1 | 0 | 464 | 32 | Not found |
 | 0x000087d | 0x400043e8 | 1 | 0 | 500 | 3  | Not found |
@@ -260,14 +260,38 @@ Attacked rows 0, 2 in bank 0
 
 
 Attacked rows 1, 3 in bank 0
-| Address (BIST) | Address (Rowhammer) | Row | Bank | Column | Bit number (1-62) | Refresh rate appeared (Trefi ranges from 7.8 us to 0.512 sec) |
-| -------------- | ------------------- | --- | ---- | ------ | ---------- | --------------------- |
-| 0 | 0 | 0 | 0 | 0 | 0 | Not found |
-| 0 | 0 | 0 | 0 | 0 | 0 | Not found |
-| 0 | 0 | 0 | 0 | 0 | 0 | Not found |
-| 0 | 0 | 0 | 0 | 0 | 0 | Not found |
-| 0 | 0 | 0 | 0 | 0 | 0 | Not found |
-| 0 | 0 | 0 | 0 | 0 | 0 | Not found |
+| Address (BIST) | Address (Rowhammer) | Row | Bank | Column | Bit number (1-64) | Refresh rate appeared (Trefi ranges from 7.8 us to 0.512 sec) |
+| -------------- | -------------------- | --- | ---- | ------ | ---------- | --------------------- |
+| 0x0000020 | 0x40000100 | 0 | 0 | 128  | 25 | Not found |
+| 0x000004e | 0x40000270 | 0 | 0 | 312  | 49 | Not found |
+| 0x000005f | 0x400002f8 | 0 | 0 | 380  | 42 | 0.512 sec |
+| 0x0000063 | 0x40000318 | 0 | 0 | 396  | 50 | 0.256 sec |
+| 0x00000a5 | 0x40000528 | 0 | 0 | 660  | 4  | Not found |
+| 0x00000af | 0x40000578 | 0 | 0 | 700  | 64 | Not found |
+| 0x00000b8 | 0x400005c0 | 0 | 0 | 736  | 42 | Not found |
+| 0x00000cd | 0x40000668 | 0 | 0 | 820  | 4  | Not found |
+| 0x00000ec | 0x40000760 | 0 | 0 | 944  | 17 | Not found |
+| 0x0001001 | 0x40008008 | 2 | 0 | 4    | 44 | 0.256 sec |
+| 0x0001012 | 0x40008090 | 2 | 0 | 72   | 48 | 0.256 sec |
+| 0x0001018 | 0x400080c0 | 2 | 0 | 96   | 34 | 0.256 sec |
+| 0x0001037 | 0x400081b8 | 2 | 0 | 220  | 13 | Not found |
+| 0x0001039 | 0x400081c8 | 2 | 0 | 228  | 32 | Not found |
+| 0x000103C | 0x400081e0 | 2 | 0 | 240  | 19 | Not found |
+| 0x0001040 | 0x40008200 | 2 | 0 | 256  | 1  | Not found |
+| 0x0001056 | 0x400082b0 | 2 | 0 | 344  | 3  | Not found |
+| 0x0001062 | 0x40008310 | 2 | 0 | 392  | 17 | Not found |
+| 0x0001065 | 0x40008328 | 2 | 0 | 404  | 44 | Not found |
+| 0x0001075 | 0x400083a8 | 2 | 0 | 468  | 16, 22 | 0.512 sec, Not found |
+| 0x0001086 | 0x40008430 | 2 | 0 | 536  | 6  | Not found |
+| 0x000109f | 0x400084f8 | 2 | 0 | 636  | 6  | Not found |
+| 0x00010a8 | 0x40008540 | 2 | 0 | 672  | 33 | Not found |
+| 0x00010ab | 0x40008558 | 2 | 0 | 684  | 49 | 0.032 sec |
+| 0x00010b2 | 0x40008590 | 2 | 0 | 712  | 47 | Not found |
+| 0x00010be | 0x400085f0 | 2 | 0 | 760  | 42 | 0.256 sec |
+| 0x00010cb | 0x40008658 | 2 | 0 | 812  | 24 | Not found |
+| 0x00010d8 | 0x400086c0 | 2 | 0 | 864  | 5, 19 | Not found, 0.016 sec |
+| 0x00010f3 | 0x40008798 | 2 | 0 | 972  | 58 | 0.512 sec |
+| 0x00010fe | 0x400087f0 | 2 | 0 | 1016 | 58 | Not found |
 
 
 
