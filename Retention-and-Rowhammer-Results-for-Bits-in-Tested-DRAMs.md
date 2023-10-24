@@ -293,6 +293,14 @@ Attacked rows 1, 3 in bank 0
 | 0x00010f3 | 0x40008798 | 2 | 0 | 972  | 58 | 0.512 sec |
 | 0x00010fe | 0x400087f0 | 2 | 0 | 1016 | 58 | Not found |
 
+Attacked rows 2, 4, bank 0
+| Address (BIST) | Address (Rowhammer) | Row | Bank | Column | Bit number (1-64) | Refresh rate appeared (Trefi ranges from 7.8 us to 0.512 sec) |
+| -------------- | -------------------- | --- | ---- | ------ | ---------- | --------------------- |
+| 0 | 0x4000c198 | 3 | 0 | 204 | 0 | Not found |
+| 0 | 0x4000c208 | 3 | 0 | 260 | 0 | Not found |
+| 0 | 0x4000c2c0 | 3 | 0 | 352 | 0 | Not found |
+| 0 | 0x4000c310 | 3 | 0 | 392 | 0 | Not found |
+| 0 | 0x4000c778 | 3 | 0 | 956 | 0 | Not found |
 
 
 ## Nexys Video board
