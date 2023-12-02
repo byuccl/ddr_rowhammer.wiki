@@ -1,3 +1,5 @@
+
+#  **OUTDATED!!** 
 The following steps are instructions on how to setup the rowhammer-tester: 
 
 1. To install the dependencies needed, run the following command:
