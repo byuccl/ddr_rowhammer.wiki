@@ -43,6 +43,13 @@ This is a repository cloned when installing LiteX. All the boards supported by L
 
 We have two branches of the ddr_rowhammer repository active for our radiation experiment in 2023: beam-test-changed-bist, and refresh_change. To set up our BIST, follow the instructions in our [setup wiki.](https://github.com/byuccl/ddr_rowhammer/wiki/Instructions-to-setup-our-BIST-designs) The 'beam-test-changed-bist' branch contains the original BIST we used for the radiation experiment. The 'refresh_change' branch is the same, but we've added commands to change the refresh rate (in clock ck). 
 
+## Antmicro Datacenter board
+
+I'm not sure where to post this, but the Antmicro Datacenter board schematic in the pdf on the [data-center-dram-tester](https://github.com/antmicro/data-center-dram-tester) in the doc directory has been updated (as their board has been updated), and the pins no longer match those for the datacenter boards we got from 2023. I'm posting the pdf that matches our board below with the pins here in hopes that yall will find it and it will be useful.
+
+[data-center-dram-tester-current.pdf](https://github.com/byuccl/ddr_rowhammer/files/14528695/data-center-dram-tester-current.pdf)
+
+
 ## Other info
 
 In the past, we were figuring out how to add ecc functionality to the LiteDRAM controller with the VexRiscv_smp processor, and using the program Linux-on-Litex to run it. The wiki page to set this entire project up [is here](https://github.com/byuccl/ddr_rowhammer/wiki/Instructions-to-setup-our-ECC-designs), and everything for that is on the 'ecc-build' branch of the ddr_rowhammer repository. The wiki page to create the TMR of the design [is here.](https://github.com/byuccl/ddr_rowhammer/wiki/Making-TMR) Th was made to help with Andy Wilson's and Ethan Campbell's experiment with improving FPGA performance. 
