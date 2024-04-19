@@ -1,0 +1,1 @@
+The purpose of this wiki is to discuss our paper and come up with a list of key ideas we want to explore, some data we want to present, and contrast the paper we are going ot write with the Korean paper that was published. What experiments do we have that are different, what tables might we present, and what conclusions could we present that were not in the Korean paper.
