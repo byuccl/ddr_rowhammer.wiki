@@ -1,1 +1,8 @@
-The purpose of this wiki is to discuss our paper and come up with a list of key ideas we want to explore, some data we want to present, and contrast the paper we are going ot write with the Korean paper that was published. What experiments do we have that are different, what tables might we present, and what conclusions could we present that were not in the Korean paper.
+The purpose of this wiki is to discuss our paper and come up with a list of key ideas we want to explore, some data we want to present, and contrast the paper we are going to write with the Korean paper that was published. What experiments do we have that are different, what tables might we present, and what conclusions could we present that were not in the Korean paper.
+
+We will compare all the results we have: Chip IR test, refresh tests, and rowhammer tests for all the boards we have for the 6 boards: Irradiated and non-irradiated nexys4ddr, nexys video, and antmicro datacenter board. While the Korean paper measured the rowhammer effect and refresh test before and after on two DDR4 memories, we will measure the rowhammer effect and refresh test on the DDR2, DDR3, and DDR4 memories. One possibility is to show which of these DDR memories are more vulnerable after radiation. Unlike the Korean paper, we found specific areas on the DDR memories - some which are vulnerable and some which are not to the rowhammer effect and refresh tests - and can share those in our results. We can compare these areas between each memory. We have let a few boards sit for a long time with no refresh - 2 hours to 24 hours - and can include a comparison of the rowhammer effect with bits from these tests as well. 
+
+
+We could possibly use a comparison of the rowhammer effect and refresh test across the DDR2, DDR3, and DDR4, and show which ones are more vulnerable. 
+
+In the future we could compare tests with an LPDDR4 and the DDR4.
