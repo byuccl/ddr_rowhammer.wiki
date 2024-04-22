@@ -1,7 +1,7 @@
 
-#  **OUTDATED!!** 
 
-**Check the instructions under the BYUCCL rowhammer-tester fork:**  [BYUCCL Rowhammer Tester](https://github.com/byuccl/rowhammer-tester/wiki)
+**Check the instructions under the BYUCCL rowhammer-tester fork:**  [BYUCCL Rowhammer Tester](https://github.com/byuccl/rowhammer-tester/wiki). 
+The instructions here are for an older commit but should still be good. 
 
 
 
