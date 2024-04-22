@@ -1,5 +1,11 @@
 
 #  **OUTDATED!!** 
+
+**Check the instructions under the BYUCCL rowhammer-tester fork:**  [BYUCCL Rowhammer Tester](https://github.com/byuccl/rowhammer-tester/wiki)
+
+
+
+
 The following steps are instructions on how to setup the rowhammer-tester: 
 
 1. To install the dependencies needed, run the following command:
