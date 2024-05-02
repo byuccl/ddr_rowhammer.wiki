@@ -43,6 +43,10 @@ This is a repository cloned when installing LiteX. All the boards supported by L
 
 We have two branches of the ddr_rowhammer repository active for our radiation experiment in 2023: beam-test-changed-bist, and refresh_change. To set up our BIST, follow the instructions in our [setup wiki.](https://github.com/byuccl/ddr_rowhammer/wiki/Instructions-to-setup-our-BIST-designs) The 'beam-test-changed-bist' branch contains the original BIST we used for the radiation experiment. The 'refresh_change' branch is the same, but we've added commands to change the refresh rate (in clock ck). 
 
+## Rowhammer-Tester
+
+Antmicro has created a [rowhammer-tester](https://github.com/antmicro/rowhammer-tester) using mostly submodules of litex, litedram, and others that they have forked. 
+
 ## Antmicro Datacenter board
 
 I'm not sure where to post this, but the Antmicro Datacenter board schematic in the pdf on the [data-center-dram-tester](https://github.com/antmicro/data-center-dram-tester) in the doc directory has been updated (as their board has been updated), and the pins no longer match those for the datacenter boards we got from 2023. I'm posting the pdf that matches our board below with the pins here in hopes that yall will find it and it will be useful.
