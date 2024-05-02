@@ -45,7 +45,7 @@ We have two branches of the ddr_rowhammer repository active for our radiation ex
 
 ## Rowhammer-Tester
 
-Antmicro has created a [rowhammer-tester](https://github.com/antmicro/rowhammer-tester) using mostly submodules of litex, litedram, and others that they have forked. Dr. Wirthlin has [forked](https://github.com/byuccl/rowhammer-tester/) this on the byuccl account. [We have a wiki page](https://github.com/byuccl/ddr_rowhammer/wiki/Instructions-to-Setup-the-rowhammer-tester) for setting up this project here. Forewarning: this is a messy project.
+Antmicro has created a [rowhammer-tester](https://github.com/antmicro/rowhammer-tester) using mostly submodules of litex, litedram, and others that they have forked. This allows us to hammer rows on all three boards. Dr. Wirthlin has [forked](https://github.com/byuccl/rowhammer-tester/) this on the byuccl account, and we've added a script to run a bitstream on the nexys video and nexys4ddr boards. [We have a wiki page](https://github.com/byuccl/ddr_rowhammer/wiki/Instructions-to-Setup-the-rowhammer-tester) for setting up this project here. 
 
 ## Antmicro Datacenter board
 
