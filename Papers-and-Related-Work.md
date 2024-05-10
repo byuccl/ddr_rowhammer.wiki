@@ -24,6 +24,7 @@ Put links to papers here:
 * [TeleHammer: A Formal Model of Implicit Rowhammer](https://arxiv.org/pdf/1912.03076.pdf)
 * [PROTRR: Principled yet Optimal In-DRAM Target Row Refresh](https://comsec.ethz.ch/wp-content/files/protrr_sp22.pdf)
 * [TRRScope: Understanding Target Row Refresh Mechanism for Modern DDR Protection](https://par.nsf.gov/servlets/purl/10351034)
+* [Experiments and root cause analysis for active-precharge hammering fault in DDR3 SDRAM under 3 × nm technology](https://www.sciencedirect.com/science/article/pii/S0026271415302742)
 
 Steve Guertin (from JPL) papers:
 * [Here is Steve’s paper on bleeddown patterns and stuck bits](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4638613)
