@@ -25,6 +25,7 @@ Put links to papers here:
 * [PROTRR: Principled yet Optimal In-DRAM Target Row Refresh](https://comsec.ethz.ch/wp-content/files/protrr_sp22.pdf)
 * [TRRScope: Understanding Target Row Refresh Mechanism for Modern DDR Protection](https://par.nsf.gov/servlets/purl/10351034)
 * [Experiments and root cause analysis for active-precharge hammering fault in DDR3 SDRAM under 3 × nm technology](https://www.sciencedirect.com/science/article/pii/S0026271415302742)
+* [ZENHAMMER: Rowhammer Attacks on AMD Zen-based Platforms](https://comsec.ethz.ch/wp-content/files/zenhammer_sec24.pdf)
 
 Steve Guertin (from JPL) papers:
 * [Here is Steve’s paper on bleeddown patterns and stuck bits](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4638613)
