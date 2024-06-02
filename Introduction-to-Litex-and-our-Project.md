@@ -1,5 +1,15 @@
 The wiki page to introduce any new incoming person to our project.
 
+## Essential Principles of the Rowhammer Effect
+
+We have created a [wiki page](https://github.com/byuccl/ddr_rowhammer/wiki/Papers-and-Related-Work) with papers and works we've reviewed. I would like to suggest three to read which are essential:
+
+* [Flipping Bits in Memory without accessing them](https://research.ece.cmu.edu/safari/pubs/kim-isca14.pdf)
+* [Rowhammer: A Retrospective](https://people.inf.ethz.ch/omutlu/pub/RowHammer-Retrospective_ieee_tcad19-official.pdf)
+* [Fundamentally Understanding and Solving Rowhammer](https://arxiv.org/pdf/2211.07613.pdf)
+
+Additionally, for more on the irradiation of DRAM, see the wiki page under the section "Steve Guertin (from JPL) papers".
+
 ## Migen
 
 Migen is a python-based tool meant to improve the Verilog and FHDL design process. The main page for it can be found here:
