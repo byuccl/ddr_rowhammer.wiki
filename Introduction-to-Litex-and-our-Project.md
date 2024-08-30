@@ -34,7 +34,7 @@ In LiteX, you will find that many wiki pages have been created and left as TODO'
 2. Start the litex server with the command ```litex_server --uart --uart-port=/dev/ttyUSBX```
 3. In a new terminal, open the bios (or app you are using) with the command ```litex_term crossover```
 
-
+NOTE: Using the instructions above results in the message: "WARNING:SoC:crossover+uartbone UART: is deprecated please use --uart-name="crossover" --with-uartbone"
 We did talk a bit about using the ```litex_term``` command in the wiki pages below for setting up our BIST. One more useful not-so-easy-to-find README, in which there is a LiteX-provided example app that you can load in place of the default bios, [is here, called  Bare Metal Demo App.](https://github.com/enjoy-digital/litex/tree/master/litex/soc/software/demo)
 
 ## FPGA_101
