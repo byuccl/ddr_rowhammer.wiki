@@ -8,7 +8,7 @@ We have created a [wiki page](https://github.com/byuccl/ddr_rowhammer/wiki/Paper
 * [Rowhammer: A Retrospective](https://people.inf.ethz.ch/omutlu/pub/RowHammer-Retrospective_ieee_tcad19-official.pdf)
 * [Fundamentally Understanding and Solving Rowhammer](https://arxiv.org/pdf/2211.07613.pdf)
 
-Additionally, for more on the irradiation of DRAM, see the wiki page under the section "Steve Guertin (from JPL) papers".
+Additionally, for more on the irradiation of DRAM, see the [wiki page](https://github.com/byuccl/ddr_rowhammer/wiki/Papers-and-Related-Work) under the section "Steve Guertin (from JPL) papers".
 
 ## Migen
 
