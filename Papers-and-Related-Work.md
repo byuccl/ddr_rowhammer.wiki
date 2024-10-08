@@ -9,6 +9,7 @@ Put links to papers here:
 * [Flipping Bits in Memory Without Accessing Them: An Experimental Study of DRAM Disturbance Errors](https://research.ece.cmu.edu/safari/pubs/kim-isca14.pdf)
 * [Study of proton radiation effect to row hammer fault in DDR4 SDRAMs](https://www.sciencedirect.com/science/article/pii/S0026271417305474?via%3Dihub)
 * [Study of TID effects on one row hammering using gamma in DDR4 SDRAMs](https://ieeexplore.ieee.org/document/8353690/authors#authors)
+* [Exploitations of Multiple Rows Hammering and Retention Time Interactions in DRAM Using X-Ray Radiation](https://ieeexplore.ieee.org/abstract/document/9558843)
 * [Effects of Thermal Neutron Irradiation on a Self-Refresh DRAM](https://ieeexplore.ieee.org/document/9080918)
 * [Neutron-induced effects on a self-refresh DRAM](https://www.sciencedirect.com/science/article/pii/S0026271421003723#bb0090)
 * [High-Energy Versus Thermal Neutron Contribution to Processor and Memory Error Rates](https://ieeexplore.ieee.org/abstract/document/8975983)
