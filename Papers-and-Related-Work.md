@@ -10,6 +10,7 @@ Put links to papers here:
 * [Study of proton radiation effect to row hammer fault in DDR4 SDRAMs](https://www.sciencedirect.com/science/article/pii/S0026271417305474?via%3Dihub)
 * [Study of TID effects on one row hammering using gamma in DDR4 SDRAMs](https://ieeexplore.ieee.org/document/8353690/authors#authors)
 * [Exploitations of Multiple Rows Hammering and Retention Time Interactions in DRAM Using X-Ray Radiation](https://ieeexplore.ieee.org/abstract/document/9558843)
+* [RowPress: Amplifying Read Disturbance in Modern DRAM Chips](https://dl.acm.org/doi/pdf/10.1145/3579371.3589063)
 * [Estimation of the Trap Energy Characteristics of Row Hammer-Affected Cells in Gamma-Irradiated DDR4 DRAM](https://ieeexplore.ieee.org/abstract/document/9706223)
 * [Effects of Thermal Neutron Irradiation on a Self-Refresh DRAM](https://ieeexplore.ieee.org/document/9080918)
 * [Neutron-induced effects on a self-refresh DRAM](https://www.sciencedirect.com/science/article/pii/S0026271421003723#bb0090)
