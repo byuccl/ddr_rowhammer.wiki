@@ -30,6 +30,7 @@ Put links to papers here:
 * [Experiments and root cause analysis for active-precharge hammering fault in DDR3 SDRAM under 3 × nm technology](https://www.sciencedirect.com/science/article/pii/S0026271415302742)
 * [ZENHAMMER: Rowhammer Attacks on AMD Zen-based Platforms](https://comsec.ethz.ch/wp-content/files/zenhammer_sec24.pdf)
 * [Google Zero Blog: Exploiting the DRAM rowhammer bug to gain kernel priveledges](https://googleprojectzero.blogspot.com/2015/03/exploiting-dram-rowhammer-bug-to-gain.html)
+* [Rowhammer Attacks in Dynamic Random-Access Memory and Defense Methods](https://www.mdpi.com/1424-8220/24/2/592)
 
 Steve Guertin (from JPL) papers:
 * [Here is Steve’s paper on bleeddown patterns and stuck bits](https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=4638613)
