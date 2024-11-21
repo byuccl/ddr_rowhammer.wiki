@@ -2,7 +2,7 @@ The wiki page to introduce any new incoming person to our project.
 
 ## Essential Principles of the Rowhammer Effect
 
-We have created a [wiki page](https://github.com/byuccl/ddr_rowhammer/wiki/Papers-and-Related-Work) with papers and works we've reviewed. I would like to suggest three to read which are essential to know what research has been done on the rowhammer effect:
+We have created a [wiki page](https://github.com/byuccl/ddr_rowhammer/wiki/Papers-and-Related-Work) with papers and works we've reviewed. I would like to suggest four papers to read which are essential to know what research has been done on the rowhammer effect. "Flipping Bits in Memory without accessing them" is the first paper written about the rowhammer effect, and the other three are survey papers summarizing all the research done till 2024.
 
 * [Flipping Bits in Memory without accessing them](https://research.ece.cmu.edu/safari/pubs/kim-isca14.pdf)
 * [Rowhammer: A Retrospective](https://people.inf.ethz.ch/omutlu/pub/RowHammer-Retrospective_ieee_tcad19-official.pdf)
