@@ -7,6 +7,7 @@ We have created a [wiki page](https://github.com/byuccl/ddr_rowhammer/wiki/Paper
 * [Flipping Bits in Memory without accessing them](https://research.ece.cmu.edu/safari/pubs/kim-isca14.pdf)
 * [Rowhammer: A Retrospective](https://people.inf.ethz.ch/omutlu/pub/RowHammer-Retrospective_ieee_tcad19-official.pdf)
 * [Fundamentally Understanding and Solving Rowhammer](https://arxiv.org/pdf/2211.07613.pdf)
+* [Rowhammer Attacks in Dynamic Random-Access Memory and Defense Methods](https://www.mdpi.com/1424-8220/24/2/592)
 
 Additionally, for more on the irradiation of DRAM, see the [wiki page](https://github.com/byuccl/ddr_rowhammer/wiki/Papers-and-Related-Work) under the section "Steve Guertin (from JPL) papers".
 
