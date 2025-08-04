@@ -1,4 +1,4 @@
-The wiki page to introduce any new incoming person to our project.
+The wiki page to introduce any new incoming person to information about and tools for our project. Read the guide first before going to the links.
 
 ## Essential Principles of the Rowhammer Effect
 
