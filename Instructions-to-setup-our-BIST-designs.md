@@ -7,7 +7,9 @@
 ### Running BIST automatically
 
 [File for the Nexys4DDR](https://github.com/byuccl/ddr_rowhammer/blob/refresh_change/beam-test/test_scripts/refresh_plotter_nexys4ddr.py)
+
 [File for the Nexys Video](https://github.com/byuccl/ddr_rowhammer/blob/refresh_change/beam-test/test_scripts/refresh_plotter_nexysvideo.py)
+
 [File for Antmicro Datacenter DDR4 Tester](https://github.com/byuccl/ddr_rowhammer/blob/refresh_change/beam-test/test_scripts/refresh_plotter_antmicro.py)
 
 ### Bit Comparison Between BIST and Row Hammer Tester Automation Scripts (Current Files)
@@ -15,8 +17,11 @@
 Mostly the "LOG_FILE_STRINGS" variable just has to be adjusted, depending on where the scripts from the refresh tests are located. 
 
 [Nexys4DDR Ir](https://github.com/byuccl/ddr_rowhammer/blob/refresh_change/beam-test/test_scripts/getAllErrorBitsFromRW_nexys4ddr.py)
+
 [Nexys4DDR Nonir](https://github.com/byuccl/ddr_rowhammer/blob/refresh_change/beam-test/test_scripts/getAllErrorBitsFromRW_nexys4ddr_nonir.py)
+
 [Nexys Video Ir](https://github.com/byuccl/ddr_rowhammer/blob/refresh_change/beam-test/test_scripts/getAllErrorBitsFromRW_nexys_video_ir.py)
+
 [Nexys Video NonIr](https://github.com/byuccl/ddr_rowhammer/blob/refresh_change/beam-test/test_scripts/getAllErrorBitsFromRW_nexys_video_nonir_whatthecrap_TBC_.py)
 
 ## BIST commands
