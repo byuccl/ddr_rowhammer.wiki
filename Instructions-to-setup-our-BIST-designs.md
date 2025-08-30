@@ -2,9 +2,9 @@
 
 [LiteDRAM Modified BIST Documentation.pptx](https://github.com/byuccl/ddr_rowhammer/files/11739407/LiteDRAM.Modified.BIST.Documentation.pptx)
 
-## References to files
-
 ### Running BIST automatically
+
+The following are Python Scripts that send commands to the FPGA boards and run our BIST for the DRAM chips automatically for each FPGA board.
 
 [File for the Nexys4DDR](https://github.com/byuccl/ddr_rowhammer/blob/refresh_change/beam-test/test_scripts/refresh_plotter_nexys4ddr.py)
 
@@ -13,6 +13,8 @@
 [File for Antmicro Datacenter DDR4 Tester](https://github.com/byuccl/ddr_rowhammer/blob/refresh_change/beam-test/test_scripts/refresh_plotter_antmicro.py)
 
 ### Bit Comparison Between BIST and Row Hammer Tester Automation Scripts (Current Files)
+
+The following are python scripts that take log files from the row hammer tester and compare them to the output of the BIST log files.
 
 Mostly the "LOG_FILE_STRINGS" variable just has to be adjusted, depending on where the scripts from the refresh tests are located. 
 
@@ -26,7 +28,7 @@ Mostly the "LOG_FILE_STRINGS" variable just has to be adjusted, depending on whe
 
 ## BIST commands
 
-Most of these are documented in the presentation.
+Most of these are documented in the presentation in the link above.
 
 ```sdram_bist_pat <value>```
 
